@@ -24,6 +24,8 @@ Modo desenvolvimento: em `localhost` ou com `?dev` no URL, cada envio aparece em
 - Datas e estado dos jantares de Natal e Réveillon; menu de Réveillon (exemplo do Instagram).
 - Carta real e preços (atual é exemplo).
 - Permissão para usar as fotos do Instagram; nomes dos pratos das fotos.
+- Fotos de casamentos, batizados, empresa, namorados e tenda são ilustrativas (Unsplash, créditos em img/creditos-fotos.json): trocar por fotos reais de eventos no Diversus quando existam.
+- Data e menu do Dia dos Namorados 2027 (o cartaz é o do ano passado).
 - Telefone fixo 216 067 257 (visto nos posts) usado no botão «Ligar».
 - Réveillon 2026/27 marcado como ESGOTADO (cartaz real, 85 €).
 - Texto de apresentação "O Espaço".
