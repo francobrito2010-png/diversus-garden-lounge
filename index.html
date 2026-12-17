@@ -1,531 +1,565 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Diversus Garden Lounge — O jardim secreto de Loures</title>
-<meta name="description" content="Diversus Garden Lounge: restaurante, bar e esplanadas num jardim em Loures. Reservas por WhatsApp. Eventos e casamentos.">
-<meta property="og:title" content="Diversus Garden Lounge — O jardim secreto de Loures">
-<meta property="og:description" content="Restaurante · Bar · Esplanadas. Reservas por WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diversus Garden Lounge · O jardim secreto de Loures</title>
+<meta name="description" content="Diversus Garden Lounge: restaurante, bar e esplanadas num jardim com mais de 800 plantas em Loures. Reservas por WhatsApp. Eventos e casamentos.">
+<meta name="robots" content="noindex, nofollow, noai, noimageai">
+<meta name="author" content="Franco Brito">
+<meta name="theme-color" content="#0E1A14">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
-<meta property="og:image" content="assets/img/hero.svg">
-<meta name="theme-color" content="#0E1A14">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<meta property="og:title" content="Diversus Garden Lounge · O jardim secreto de Loures">
+<meta property="og:description" content="Restaurante · Bar · Esplanadas. Reservas por WhatsApp.">
+<meta property="og:image" content="https://francobrito2010-png.github.io/diversus-garden-lounge/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/cormorant-300.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Diversus Garden Lounge","telephone":"+351935321737","address":{"@type":"PostalAddress","streetAddress":"Rua Comandante Sacadura Cabral 34, Quinta da Piedade","postalCode":"2660-071","addressLocality":"Loures","addressCountry":"PT"},"sameAs":["https://www.instagram.com/diversusgardenlounge/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"01:00"}]}</script>
 <style>
-:root{--bg:#0E1A14;--bg2:#16281F;--gold:#C8A15A;--gold2:#e0c48c;--cream:#F4EEDF;--muted:#B9B3A0;--ink:#1d2a22;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif;--hh:68px}
+@font-face{font-family:Corm;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/cormorant-300.woff2) format("woff2")}
+@font-face{font-family:Corm;font-style:italic;font-weight:300;font-display:swap;src:url(fonts/cormorant-300i.woff2) format("woff2")}
+@font-face{font-family:Jost;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/jost-300.woff2) format("woff2")}
+@font-face{font-family:Jost;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-400.woff2) format("woff2")}
+:root{--ink:#0E1A14;--deep:#16281F;--deep2:#0a130e;--gold:#C8A15A;--line:rgba(200,161,90,.3);--ivory:#F4EEDF;--mut:#B9B3A0;
+  --serif:Corm,"Cormorant Garamond",Garamond,serif;--sans:Jost,system-ui,sans-serif;--bar:58px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:var(--hh)}
-body{background:var(--bg);color:var(--cream);font:300 1.0625rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-a{color:inherit}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{background:var(--ink);color:var(--ivory);font:300 16px/1.75 var(--sans);overflow-x:clip;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+img{-webkit-user-drag:none}
+img,iframe{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:1rem;top:-4rem;background:var(--gold);color:var(--bg);padding:.6rem 1rem;z-index:100}.skip:focus{top:1rem}
-.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
-section{padding:clamp(4.5rem,11vw,8rem) 0}
-.alt{background:var(--bg2)}
-.eyebrow{font:500 .75rem/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
-h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}
-h2{font-size:clamp(2.2rem,6.5vw,3.6rem);margin:.9rem 0 1rem}
-h3{font-size:1.65rem}
-.lead{color:var(--muted);max-width:40rem}
-.head{text-align:center;margin-bottom:clamp(2.5rem,6vw,4rem)}.head .lead{margin-inline:auto}
-.orn{display:block;width:120px;height:22px;margin:1.1rem auto 0;color:var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.8rem 1.7rem;border:1px solid var(--gold);background:var(--gold);color:var(--bg);font:500 .8rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s}
-.btn:hover{background:var(--gold2)}
-.btn.ghost{background:transparent;color:var(--cream)}.btn.ghost:hover{background:rgba(200,161,90,.14)}
-.btn[disabled]{opacity:.55;cursor:not-allowed}
-.btn svg{width:18px;height:18px}
-/* header */
-.hdr{position:fixed;inset:0 0 auto;z-index:50;height:var(--hh);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
-.hdr.solid{background:rgba(14,26,20,.96);border-color:rgba(200,161,90,.25)}
-.hdr .wrap{height:100%;display:flex;align-items:center;gap:1rem}
-.logo{text-decoration:none;font-family:var(--serif);line-height:1;margin-right:auto}
-.logo b{display:block;font-weight:500;font-size:1.45rem;letter-spacing:.32em}
-.logo small{display:block;font:400 .58rem var(--sans);letter-spacing:.42em;color:var(--gold);margin-top:.3rem}
-.nav ul{list-style:none;display:flex;gap:1.6rem}
-.nav a{white-space:nowrap;text-decoration:none;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);opacity:.85}
-.nav a:hover{opacity:1;color:var(--gold)}
-.lang{display:flex;border:1px solid rgba(200,161,90,.5)}
-.lang button{background:none;border:0;padding:.35rem .55rem;font-size:.72rem;letter-spacing:.12em;cursor:pointer;color:var(--muted);min-width:36px;min-height:34px}
-.lang button[aria-pressed=true]{background:var(--gold);color:var(--bg)}
-.hdr .btn{min-height:40px;padding:.55rem 1.1rem;font-size:.7rem}
-.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
-.burger span{display:block;width:24px;height:1px;background:var(--cream);margin:6px auto;transition:.3s}
-@media (max-width:1180px){
- .burger{display:block}.hdr .btn.top{display:none}
- .nav{position:fixed;inset:var(--hh) 0 auto;background:var(--bg);border-bottom:1px solid rgba(200,161,90,.3);padding:1.5rem 1.25rem 2rem;display:none}
- .nav.open{display:block}
- .nav ul{flex-direction:column;gap:0}.nav a{display:block;padding:.9rem 0;font-size:.9rem;border-bottom:1px solid rgba(244,238,223,.08)}
- .nav .btn{display:flex;margin-top:1.4rem}
- .burger[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.burger[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
-}
-@media (min-width:1181px){.nav .btn{display:none}}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(38px,6vw,72px)}
+h3{font-size:clamp(26px,2.4vw,32px)}
+em{font-style:italic;color:var(--gold)}
+section[id]{scroll-margin-top:20px}
+
+/* entrada: portão do jardim */
+.veil{position:fixed;inset:0;z-index:100;display:grid;place-items:center;pointer-events:none;animation:gone 0s 2.9s forwards}
+.veil i{position:absolute;top:0;bottom:0;width:50.2%;background:linear-gradient(90deg,#08110c,#14251b 60%,#0a140f);animation:1.5s 1.3s cubic-bezier(.7,0,.2,1) forwards}
+.veil i.l{left:0;border-right:1px solid var(--line);animation-name:openL}
+.veil i.r{right:0;border-left:1px solid var(--line);animation-name:openR}
+.veil .wm{position:relative;animation:mark 1.6s ease forwards}
+@keyframes openL{to{transform:translateX(-101%)}}
+@keyframes openR{to{transform:translateX(101%)}}
+@keyframes mark{0%{opacity:0;transform:scale(.96)}35%,65%{opacity:1}100%{opacity:0;transform:scale(1.04)}}
+@keyframes gone{to{visibility:hidden}}
+.wm{display:grid;justify-items:center;font-family:var(--serif);line-height:1;color:var(--gold)}
+.wm b{font-weight:300;font-size:clamp(40px,12vw,64px);letter-spacing:.18em;margin-right:-.18em}
+.wm small{font:400 10px var(--sans);letter-spacing:.62em;margin:12px -.62em 0 0;color:var(--ivory)}
+
+/* topo */
+.top{position:fixed;z-index:40;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top)) clamp(18px,4vw,48px) 14px;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(14,26,20,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:rgba(200,161,90,.14)}
+.brand{display:flex;align-items:center;gap:18px}
+.logo{font-family:var(--serif);line-height:1;color:var(--gold);display:grid}
+.logo b{font-weight:300;font-size:22px;letter-spacing:.2em}
+.logo small{font:400 7px var(--sans);letter-spacing:.5em;color:var(--ivory);margin-top:5px}
+.carta-link{font:400 11px/1 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--gold);padding:16px 14px 16px 16px;border:1px solid var(--line);transition:.3s}
+.carta-link:hover{background:var(--gold);color:var(--ink)}
+.burger{width:48px;height:48px;display:grid;place-content:center;gap:8px;position:relative;z-index:2}
+.burger i{display:block;width:32px;height:1px;background:var(--gold);transition:transform .45s}
+.burger[aria-expanded=true] i:first-child{transform:translateY(4.5px) rotate(45deg)}
+.burger[aria-expanded=true] i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
+
+.menu{position:fixed;inset:0;z-index:39;background:radial-gradient(120% 80% at 80% 10%,var(--deep),var(--deep2) 70%);display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,4vh,42px);padding:86px clamp(26px,8vw,120px) calc(var(--bar) + 20px);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;overflow-y:auto}
+.menu.on{opacity:1;visibility:visible}
+.menu::before{content:"";position:absolute;inset:76px 14px calc(var(--bar) + 10px);border:1px solid rgba(200,161,90,.16);pointer-events:none}
+.menu ol{list-style:none;display:grid;gap:clamp(0px,.5vh,6px);margin-top:auto}
+.menu li a{display:flex;align-items:baseline;gap:18px;font-family:var(--serif);font-size:clamp(24px,4.2vh,44px);line-height:1.2;transition:color .3s,transform .3s}
+.menu li a:hover{color:var(--gold);transform:translateX(8px)}
+.menu small{font:300 10px var(--sans);letter-spacing:.2em;color:var(--gold);width:20px}
+.menu-info{display:flex;flex-wrap:wrap;gap:8px 48px;font-size:12px;line-height:1.7;color:var(--mut);margin-bottom:auto;border-top:1px solid var(--line);padding-top:16px}
+.langs{display:flex;align-items:center;gap:6px}
+.langs button{padding:12px 10px;min-height:44px;letter-spacing:.24em;font-size:12px;color:var(--mut)}
+.langs button.on{color:var(--gold);text-decoration:underline;text-underline-offset:6px}
+
 /* hero */
-.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:calc(var(--hh) + 2rem) 0 5rem;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,26,20,.55),rgba(14,26,20,.35) 40%,rgba(14,26,20,.95))}
-.hero h1{font-size:clamp(2.9rem,11vw,6.4rem);margin:1.2rem 0 .8rem;font-weight:400}
-.hero h1 em{color:var(--gold);font-style:italic}
-.hero .sub{font-size:.85rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2.4rem}
-.brand{font-family:var(--serif);font-size:1rem;letter-spacing:.5em;color:var(--gold)}
-.scroll{position:absolute;bottom:1.6rem;left:50%;transform:translateX(-50%);width:26px;height:42px;border:1px solid var(--gold);border-radius:14px}
-.scroll::after{content:"";position:absolute;left:50%;top:8px;width:2px;height:8px;margin-left:-1px;background:var(--gold);animation:sc 2s infinite}
-@keyframes sc{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
-/* cards */
-.grid3{display:grid;gap:1.5rem}
-@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
-.card{background:var(--bg);border:1px solid rgba(200,161,90,.28)}
-.alt .card{background:var(--bg2)}
-.card figure{aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
-.card figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
-.card:hover figure img{transform:scale(1.04)}
-.card .in{padding:1.6rem 1.5rem 1.9rem}
-.card p{color:var(--muted);margin-top:.6rem;font-size:.98rem}
-.intro{display:grid;gap:2.5rem;align-items:center;margin-bottom:3.5rem}
-@media(min-width:860px){.intro{grid-template-columns:1fr 1fr}}
-.intro figure{aspect-ratio:4/5;border:1px solid var(--gold);padding:10px}
-.intro figure img{width:100%;height:100%;object-fit:cover}
-/* menu */
-.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin-bottom:2.5rem}
-.tabs button{background:none;border:0;border-bottom:1px solid transparent;padding:.7rem 1rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);cursor:pointer;min-height:44px}
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:-40px;z-index:-2;background:url(img/hero.webp) center/cover;filter:blur(38px) brightness(.3)}
+.door{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.door img{width:100%;height:100%;object-fit:cover;animation:zoom 18s ease-out both}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:none}}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,26,20,.6),rgba(14,26,20,.1) 30%,rgba(14,26,20,.3) 55%,var(--ink) 97%)}
+.hero-txt{align-self:end;text-align:center;padding:0 24px calc(var(--bar) + 46px);display:grid;justify-items:center;gap:16px}
+.hero h1{font-size:clamp(28px,3.2vw,44px);font-style:italic}
+.meta{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--mut)}
+#estado:not(:empty){display:block;margin-top:6px;color:var(--gold)}
+.side{display:none}
+
+.sec{padding:clamp(84px,11vw,150px) clamp(22px,6vw,96px);max-width:1360px;margin:0 auto}
+.head{text-align:center;display:grid;gap:14px;margin-bottom:clamp(38px,5vw,66px);justify-items:center}
+.head p.sub{color:var(--mut);max-width:46ch}
+.eyebrow{display:flex;align-items:center;gap:14px;justify-content:center;font:400 10px var(--sans);letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+.eyebrow b{font-weight:300;letter-spacing:.2em}
+.eyebrow b::after{content:"";display:inline-block;width:38px;height:1px;background:var(--line);vertical-align:middle;margin-left:14px}
+
+/* história */
+.split{display:grid;gap:52px}
+.arch{justify-self:center;width:min(100%,430px);padding:10px;border:1px solid var(--line);border-radius:999px 999px 0 0}
+.arch img{width:100%;aspect-ratio:4/5.6;object-fit:cover;border-radius:999px 999px 0 0}
+.split .txt{display:grid;gap:20px;text-align:center;justify-items:center}
+.split .txt p:not(.eyebrow):not(.sign):not(.lead){color:var(--mut);max-width:48ch}
+.lead{font:300 clamp(23px,2.3vw,30px)/1.4 var(--serif);max-width:32ch}
+.sign{font:italic 300 26px var(--serif);color:var(--gold);margin-top:6px}
+.facts{display:flex;gap:clamp(28px,6vw,60px);justify-content:center;margin-top:8px}
+.facts strong{display:block;font:300 clamp(46px,6vw,70px)/1 var(--serif);color:var(--gold)}
+.facts span{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+
+.wide{position:relative;height:clamp(360px,62vw,640px);overflow:hidden}
+.wide img{width:100%;height:100%;object-fit:cover}
+.wide::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--ink),transparent 22%,transparent 68%,var(--ink))}
+.wide figcaption{position:absolute;z-index:1;left:0;right:0;bottom:11%;text-align:center;font:italic 300 clamp(28px,4.6vw,56px) var(--serif)}
+
+/* pratos e cocktails */
+.dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,36px)}
+.dishes article{display:grid;gap:12px;align-content:start;text-align:center;justify-items:center}
+.dishes article:nth-child(even){margin-top:56px}
+.ph{width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:999px 999px 0 0;border:1px solid var(--line);padding:8px}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 0 0}
+.dishes p{color:var(--mut);font-size:14px;max-width:30ch}
+
+.carta{max-width:none;background:radial-gradient(90% 70% at 50% 40%,var(--deep),var(--ink))}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-bottom:34px}
+.tabs button{padding:12px 14px;min-height:44px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut);border-bottom:1px solid transparent}
 .tabs button[aria-selected=true]{color:var(--gold);border-color:var(--gold)}
-.menu{max-width:760px;margin-inline:auto;border:1px solid rgba(200,161,90,.35);outline:1px solid rgba(200,161,90,.35);outline-offset:6px;padding:clamp(1.5rem,5vw,3rem)}
-.menu ul{list-style:none}
-.menu li{display:flex;align-items:baseline;gap:.8rem;padding:1rem 0;border-bottom:1px dashed rgba(200,161,90,.22)}
-.menu li:last-child{border:0}
-.menu .n{font-family:var(--serif);font-size:1.35rem}.menu .d{display:block;color:var(--muted);font-size:.9rem}
-.menu .p{margin-left:auto;color:var(--gold);font-family:var(--serif);font-size:1.2rem;white-space:nowrap}
-.note{text-align:center;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:1.4rem;opacity:.85}
-/* special dates */
-.sd{display:grid;gap:2rem}
-@media(min-width:760px){.sd{grid-template-columns:repeat(2,1fr)}}
-.frame{position:relative;background:var(--cream);color:var(--ink);padding:clamp(1.8rem,5vw,2.8rem);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-10px;text-align:center}
-.frame h3{font-size:2rem;color:var(--ink)}
-.frame .date{font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:#7b6232;margin-top:.5rem}
-.frame p{margin:1rem 0 1.6rem;color:#4b4a3f;font-weight:400;font-size:.98rem}
-.frame ul{list-style:none;margin:-.6rem 0 1.4rem;font-size:.92rem;color:#4b4a3f;font-weight:400}
-.frame .btn{width:100%}
-.frame .btn.ghost{color:var(--ink);border-color:#7b6232}
-.stamp{position:absolute;top:1.4rem;right:1rem;transform:rotate(12deg);border:2px solid #8f2f22;color:#8f2f22;padding:.3rem .7rem;font:600 .8rem var(--sans);letter-spacing:.24em}
-/* events */
-.ev{display:grid;gap:2.5rem}
-@media(min-width:900px){.ev{grid-template-columns:1fr 1fr;align-items:start}}
-.list{list-style:none}.list li{padding:.75rem 0 .75rem 1.8rem;position:relative;border-bottom:1px solid rgba(244,238,223,.08)}
-.list li::before{content:"";position:absolute;left:0;top:1.35rem;width:12px;height:1px;background:var(--gold)}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}.chips span{border:1px solid rgba(200,161,90,.45);padding:.35rem .8rem;font-size:.82rem;color:var(--muted)}
-.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:2rem}
-.mini button{aspect-ratio:1;border:0;padding:0;cursor:zoom-in;overflow:hidden;background:var(--bg)}
-.mini img,.gal img{width:100%;height:100%;object-fit:cover}
-/* forms */
-form.f{background:var(--bg);border:1px solid rgba(200,161,90,.35);padding:clamp(1.4rem,4vw,2.4rem)}
-.f h3{margin-bottom:1.2rem}
-.row{display:grid;gap:1rem}@media(min-width:560px){.row.two{grid-template-columns:1fr 1fr}}
-.fld{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1rem}
-.fld label{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.fld input,.fld select,.fld textarea{background:rgba(244,238,223,.04);border:1px solid rgba(244,238,223,.22);padding:.8rem .9rem;min-height:48px;border-radius:0;width:100%}
-.fld select option{background:var(--bg)}
-.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 1px var(--gold)}
-.fld [aria-invalid=true]{border-color:#e08a7a}
-.err{color:#f0a493;font-size:.84rem;min-height:0}
-.chk{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;margin:.4rem 0 1rem;cursor:pointer}
-.chk input{width:20px;height:20px;accent-color:var(--gold);margin-top:.2rem;flex:none}
-.alert{border-left:2px solid var(--gold);background:rgba(200,161,90,.1);padding:.8rem 1rem;font-size:.92rem;margin-bottom:1rem}
+.list{max-width:720px;margin:0 auto;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:6px;padding:clamp(22px,5vw,46px);list-style:none}
+.list li{display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px dashed rgba(200,161,90,.22)}
+.list li:last-child{border:0}
+.list .n{font:300 24px var(--serif)}
+.list .p{margin-left:auto;font:300 20px var(--serif);color:var(--gold)}
+.hint{text-align:center;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);margin-top:22px}
+
+.bar-sec .split{align-items:center}
+.cocktails{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:clamp(40px,6vw,70px)}
+.cocktails figure{aspect-ratio:3/4.4;overflow:hidden;cursor:zoom-in;background:var(--deep)}
+.cocktails img,.grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.cocktails figure:hover img,.grid figure:hover img{transform:scale(1.05)}
+
+/* datas especiais */
+.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px);align-items:start}
+.date{border:1px solid var(--line);padding:10px;position:relative}
+.date .in{border:1px solid var(--line);padding:clamp(22px,4vw,38px);text-align:center;display:grid;gap:14px;justify-items:center;background:linear-gradient(var(--deep),var(--ink))}
+.date .poster{width:100%;max-width:330px;cursor:zoom-in;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.date .d{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.date p{color:var(--mut);font-size:14px;max-width:36ch}
+.date ul{list-style:none;color:var(--mut);font-size:14px;display:grid;gap:4px}
+.stamp{position:absolute;top:26px;right:18px;transform:rotate(10deg);border:1px solid #d98b78;color:#e9a594;padding:5px 12px;font:400 11px var(--sans);letter-spacing:.3em;background:rgba(14,26,20,.85);text-transform:uppercase}
+.price{font:300 26px var(--serif);color:var(--gold)}
+
+/* botões e formulários */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:14px 26px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);font:400 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;transition:.3s;cursor:pointer}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.ghost:hover{background:var(--gold);color:var(--ink)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;background:transparent;color:var(--mut);border-color:var(--line)}
+.btn svg{width:16px;height:16px}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.ev>*{min-width:0}
+.ev-ph{display:grid;grid-template-columns:1.2fr 1fr;gap:10px;margin-bottom:30px}
+.ev-ph figure{overflow:hidden;cursor:zoom-in}
+.ev-ph figure:first-child{grid-row:span 2}
+.ev-ph img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.ev-ph figure:not(:first-child) img{aspect-ratio:1}
+.feat{list-style:none;columns:2;column-gap:28px;color:var(--mut);font-size:14px}
+.feat li{break-inside:avoid;padding:9px 0 9px 22px;position:relative;border-bottom:1px solid rgba(200,161,90,.12)}
+.feat li::before{content:"";position:absolute;left:0;top:20px;width:10px;height:1px;background:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{border:1px solid var(--line);padding:6px 14px;font-size:12px;letter-spacing:.08em}
+.note{color:var(--mut);font-size:13px;margin-top:18px}
+form.f{border:1px solid var(--line);padding:clamp(22px,4vw,40px);background:linear-gradient(var(--deep),var(--ink))}
+.f h3{margin-bottom:22px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:grid;gap:6px;margin-bottom:16px}
+.fld label{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.fld input,.fld select,.fld textarea{width:100%;min-height:50px;background:rgba(244,238,223,.04);border:0;border-bottom:1px solid var(--line);padding:12px 4px;border-radius:0;color-scheme:dark}
+.fld select option{background:var(--ink)}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:0;border-color:var(--gold);background:rgba(244,238,223,.07)}
+.fld [aria-invalid=true]{border-color:#e9a594}
+.err{color:#f0aa98;font-size:13px}
+.err:empty{display:none}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--mut);margin:6px 0 8px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--gold);margin-top:3px;flex:none}
+.chk a{color:var(--gold);text-decoration:underline}
+.alert{border-left:1px solid var(--gold);background:rgba(200,161,90,.08);padding:12px 14px;font-size:14px;margin-bottom:16px}
 .alert[hidden]{display:none}
-.f .btn{width:100%}
-.hint{font-size:.8rem;color:var(--muted);margin-top:.8rem;text-align:center}
+.alert a{color:var(--gold);text-decoration:underline}
+.f .btn{width:100%;margin-top:10px}
+.f .tiny{font-size:11px;color:var(--mut);text-align:center;margin-top:12px}
+
 /* dress code */
-.poster{max-width:720px;margin:auto;background:var(--cream);color:var(--ink);text-align:center;padding:clamp(2rem,6vw,3.5rem) clamp(1.2rem,5vw,3rem);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-12px;position:relative}
-.poster .eyebrow{color:#7b6232}
-.poster h2{color:var(--ink);letter-spacing:.12em;text-transform:uppercase;font-size:clamp(2rem,7vw,3rem)}
-.poster .quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.25rem,4vw,1.6rem);color:#3a3a30;max-width:30rem;margin:0 auto 2rem}
-.icons{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem 1rem;max-width:480px;margin:0 auto 1.6rem}
-@media(min-width:620px){.icons{grid-template-columns:repeat(6,1fr);max-width:none}}
-.icons figure{display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:#4b4a3f;font-weight:400}
-.icons svg{width:56px;height:56px}
-.poster .thanks{font-size:.9rem;color:#5b594b;font-weight:400}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
-@media(min-width:760px){.gal{grid-template-columns:repeat(4,1fr)}.gal button:nth-child(1),.gal button:nth-child(6){grid-column:span 2;grid-row:span 2}}
-.gal button{aspect-ratio:1;border:0;padding:0;cursor:zoom-in;overflow:hidden;background:var(--bg2)}
-.gal img{transition:transform .8s}.gal button:hover img{transform:scale(1.05)}
-dialog{border:0;padding:0;background:transparent;color:var(--cream);max-width:100vw;max-height:100vh}
-dialog::backdrop{background:rgba(8,14,11,.92)}
-.lb{width:100vw;height:100vh;display:grid;place-items:center}
-.lb img{max-width:min(92vw,1200px);max-height:80vh;object-fit:contain;border:1px solid rgba(200,161,90,.4)}
-.lb p{margin-top:.8rem;text-align:center;color:var(--muted);font-size:.9rem}
-.lbx{position:fixed;top:1rem;right:1rem;background:none;border:1px solid var(--gold);width:48px;height:48px;color:var(--cream);font-size:1.4rem;cursor:pointer}
-.lbn{position:fixed;top:50%;transform:translateY(-50%);background:rgba(14,26,20,.6);border:1px solid rgba(200,161,90,.5);width:48px;height:48px;color:var(--cream);font-size:1.3rem;cursor:pointer}
-.lbn.p{left:1rem}.lbn.n{right:1rem}
-/* reserve modal */
-.modal{width:min(620px,100vw);max-height:100svh;overflow:auto}
-.modal form.f{position:relative;background:var(--bg2)}
-.modal .lbx{position:absolute;top:.8rem;right:.8rem;width:44px;height:44px}
-/* contact */
-.ct{display:grid;gap:2.5rem}@media(min-width:900px){.ct{grid-template-columns:1fr 1.1fr}}
-.ct dl dt{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:1.6rem}
-.ct dl dd{margin-top:.3rem}
-.hours{list-style:none;max-width:22rem}.hours li{display:flex;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid rgba(244,238,223,.07)}
-.hours li.today{color:var(--gold)}
-.status{display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;padding:.3rem .8rem;margin-top:.8rem}
-.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
-.status.on{color:#9fd3a8}.status.off{color:#e8a597}
-.acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
-.acts .btn{flex:1 1 180px}
-.ct>*,.ev>*,.intro>*{min-width:0}
-.map{aspect-ratio:4/3;border:1px solid var(--gold);padding:8px;background:var(--bg2)}
-.map iframe{display:block;width:100%;height:100%;border:0;filter:grayscale(.4) contrast(1.05)}
-.toast{position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,150%);background:var(--cream);color:var(--ink);padding:.8rem 1.4rem;font-size:.9rem;transition:transform .35s,visibility .35s;z-index:90;visibility:hidden}
-.toast.show{transform:translate(-50%,0);visibility:visible}
-/* footer */
-footer{border-top:1px solid rgba(200,161,90,.3);padding:3.5rem 0 2.5rem;text-align:center;font-size:.9rem;color:var(--muted)}
-footer .logo{display:inline-block;margin:0 0 1.2rem}
-.soc{display:flex;gap:1rem;justify-content:center;margin:1.2rem 0}
-.soc a{width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(200,161,90,.5);color:var(--gold)}
-.soc svg{width:18px;height:18px}
-.demo{margin-top:1.6rem;font-size:.78rem;opacity:.85}
-.wa-float{position:fixed;right:1rem;bottom:1rem;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--gold);color:var(--bg);display:grid;place-items:center;box-shadow:0 4px 18px rgba(0,0,0,.35)}
-.wa-float svg{width:26px;height:26px}
-/* reveal */
-.rv{opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+.dress{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.frame{border:1px solid var(--line);padding:10px;justify-self:center;width:min(100%,430px)}
+.frame img{width:100%;cursor:zoom-in}
+.dress .txt{display:grid;gap:22px}
+.dress .quote{font:italic 300 clamp(24px,2.6vw,32px)/1.35 var(--serif)}
+.no{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.no li{border:1px solid var(--line);padding:14px 8px;text-align:center;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.no li::before{content:"";display:block;width:22px;height:22px;margin:0 auto 8px;border:1px solid #e9a594;border-radius:50%;background:linear-gradient(45deg,transparent 47%,#e9a594 47%,#e9a594 53%,transparent 53%)}
+.dress .thanks{color:var(--mut);font-size:14px}
+
+/* galeria */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.grid figure{overflow:hidden;cursor:zoom-in;aspect-ratio:4/5;background:var(--deep)}
+
+/* morada */
+.loc{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.loc>*{min-width:0}
+.map{border:1px solid var(--line);padding:8px}
+.map iframe{width:100%;height:clamp(300px,38vw,440px);border:0;filter:grayscale(1) invert(.9) sepia(.3) hue-rotate(60deg) brightness(.85)}
+.info{display:grid;gap:22px}
+.info>p{font:300 25px/1.4 var(--serif)}
+address{font-style:normal;color:var(--mut)}
+#horario{width:100%;border-collapse:collapse;font-size:13px}
+#horario td{padding:9px 0;border-bottom:1px solid rgba(200,161,90,.14);color:var(--mut)}
+#horario td:last-child{text-align:right;white-space:nowrap}
+#horario tr.hoje td{color:var(--gold);border-color:var(--gold)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.acts .btn{flex:1 1 150px;padding-inline:14px}
+
+/* rodapé */
+.foot{position:relative;isolation:isolate;text-align:center;padding:150px 22px 70px;display:grid;justify-items:center;gap:22px;overflow:hidden}
+.foot .fbg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;opacity:.4}
+.foot::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--ink),rgba(14,26,20,.35) 45%,var(--ink) 92%)}
+.foot .line{font:italic 300 clamp(26px,3.4vw,42px)/1.25 var(--serif)}
+.foot .small{font-size:12px;color:var(--mut)}
+.foot .small a{color:var(--gold)}
+.foot .credit{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);border-top:1px solid var(--line);padding-top:22px;max-width:640px}
+
+.seal{position:fixed;z-index:30;right:10px;bottom:calc(var(--bar) + 10px + env(safe-area-inset-bottom));font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);background:rgba(14,26,20,.8);border:1px solid var(--line);padding:5px 9px;border-radius:99px;pointer-events:none}
+.bar{position:fixed;z-index:45;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1.25fr 1fr;height:calc(var(--bar) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:rgba(14,26,20,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.bar a,.bar button{display:grid;place-items:center;font:400 11px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold);transition:.3s}
+.bar a:hover{color:var(--ivory)}
+.bar .main{background:linear-gradient(#c9a35e,#9a7840);color:var(--ink);border-inline:1px solid var(--line)}
+@media (min-width:900px){.bar{left:50%;right:auto;transform:translateX(-50%);width:580px;bottom:14px;height:var(--bar);padding:0;border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.6)}
+  .seal{bottom:24px;right:18px}}
+
+/* caixas: lightbox e reserva */
+.box{position:fixed;inset:0;z-index:90;background:rgba(6,11,8,.97)}
+.box[hidden]{display:none}
+.track{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar,.snap::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;padding:56px 8px 24px;min-width:0}
+.slide img{max-width:100%;max-height:calc(100dvh - 90px);object-fit:contain}
+.box .x{position:absolute;z-index:3;top:calc(8px + env(safe-area-inset-top));right:10px;width:48px;height:48px;font:300 38px/1 var(--sans);color:var(--gold)}
+.box .nav{position:absolute;z-index:3;top:50%;width:52px;height:64px;margin-top:-32px;font:300 46px/1 var(--serif);color:var(--gold);display:none}
+.box .p{left:8px}.box .n{right:8px}
+@media (hover:hover){.box .nav{display:block}}
+dialog.res{margin:auto;border:0;padding:0;background:transparent;color:var(--ivory);width:min(600px,100vw);max-height:100dvh;overflow:auto}
+dialog.res::backdrop{background:rgba(6,11,8,.9)}
+dialog.res .x{position:absolute;top:10px;right:10px;width:48px;height:48px;font:300 34px/1 var(--sans);color:var(--gold)}
+dialog.res form{position:relative}
+.toast{position:fixed;left:50%;bottom:calc(var(--bar) + 24px);transform:translate(-50%,20px);opacity:0;visibility:hidden;background:var(--ivory);color:var(--ink);padding:10px 20px;font-size:13px;transition:.35s;z-index:95}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity 1s,transform 1s}
+.rv.in{opacity:1;transform:none}
+.dots{display:none;justify-content:center;gap:8px;margin-top:20px}
+.dots i{width:18px;height:1px;background:var(--line);transition:background .3s}
+.dots i.on{background:var(--gold)}
+
+@media (min-width:900px){
+  .door{inset:auto;z-index:0;width:min(58vw,900px);height:calc(100svh - 92px);left:50%;top:76px;transform:translateX(-50%);border:1px solid var(--line);border-radius:999px 999px 0 0;padding:10px}
+  .door img{border-radius:999px 999px 0 0}
+  .door::after{inset:10px;border-radius:999px 999px 0 0;background:linear-gradient(transparent 42%,rgba(14,26,20,.55) 66%,rgba(14,26,20,.93))}
+  .hero-txt{position:relative;z-index:1;padding-bottom:96px;gap:10px}
+  .side{display:block;position:absolute;left:44px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%);letter-spacing:.7em;font-size:12px;color:var(--gold);opacity:.6}
+  .split{grid-template-columns:1fr 1fr;align-items:center;gap:8%}
+  .split .txt{text-align:left;justify-items:start}
+  .split .eyebrow,.split .facts{justify-content:flex-start}
+  .split.rev .arch{order:2}
+}
+@media (max-width:899px){
+  .snap{display:grid!important;grid-template-columns:none!important;grid-auto-flow:column;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:-22px;padding-inline:22px;scroll-padding-inline:22px;gap:12px}
+  .snap.dishes{grid-auto-columns:74%}
+  .snap.grid,.snap.cocktails{grid-auto-columns:70%}
+  .snap.dates{grid-auto-columns:88%}
+  .snap>*{scroll-snap-align:center;margin-top:0!important}
+  .dots{display:flex}
+  .loc,.ev,.dress{grid-template-columns:minmax(0,1fr)}
+  .sec{padding-block:76px}
+  .foot{padding-bottom:92px}
+}
+@media (max-width:520px){.row{grid-template-columns:1fr}.feat{columns:1}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.veil{display:none}.rv{opacity:1;transform:none;transition:none}.door img{animation:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Saltar para o conteúdo</a>
+<div class="veil" id="veil" aria-hidden="true"><i class="l"></i><i class="r"></i><div class="wm"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></div></div>
 
-<!-- Símbolos SVG reutilizáveis -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="orn" viewBox="0 0 120 22"><path d="M0 11h44M76 11h44" stroke="currentColor" stroke-width=".8"/><path d="M60 3c-4 4-4 12 0 16 4-4 4-12 0-16z" fill="currentColor"/><path d="M52 11c-3-4-8-5-11-3 3 3 8 4 11 3zM68 11c3-4 8-5 11-3-3 3-8 4-11 3zM52 11c-3 4-8 5-11 3 3-3 8-4 11-3zM68 11c3 4 8 5 11 3-3-3-8-4-11-3z" fill="currentColor" opacity=".8"/></symbol>
- <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></symbol>
- <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></symbol>
- <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></symbol>
- <symbol id="no" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="none" stroke="#8f2f22" stroke-width="3"/><path d="M11.5 11.5l41 41" stroke="#8f2f22" stroke-width="3"/></symbol>
-</svg>
-
-<header class="hdr" id="hdr">
- <div class="wrap">
-  <a class="logo" href="#top" aria-label="Diversus Garden Lounge — início"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></a>
-  <nav class="nav" id="nav" aria-label="Principal">
-   <ul>
-    <li><a href="#espaco" data-i18n="nav_espaco">O Espaço</a></li>
-    <li><a href="#ementa" data-i18n="nav_ementa">Ementa</a></li>
-    <li><a href="#eventos" data-i18n="nav_eventos">Eventos</a></li>
-    <li><a href="#datas" data-i18n="nav_datas">Datas Especiais</a></li>
-    <li><a href="#dresscode" data-i18n="nav_dress">Dress Code</a></li>
-    <li><a href="#contactos" data-i18n="nav_contactos">Contactos</a></li>
-   </ul>
-   <button class="btn js-reserve" type="button" data-i18n="reservar">Reservar</button>
-  </nav>
-  <div class="lang" role="group" aria-label="Idioma / Language">
-   <button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+<header class="top" id="top">
+  <div class="brand">
+    <a class="logo" href="#inicio" aria-label="Diversus Garden Lounge"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></a>
+    <a class="carta-link" href="#ementa" data-t="nav_carta">Ementa</a>
   </div>
-  <button class="btn top js-reserve" type="button" data-i18n="reservar">Reservar</button>
-  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="sr" data-i18n="menu">Menu</span><span></span><span></span></button>
- </div>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
 
-<main id="main">
- <section class="hero" id="top">
-  <img data-img="hero" alt="" fetchpriority="high">
-  <div class="wrap">
-   <p class="brand rv">DIVERSUS</p>
-   <h1 class="rv" data-i18n-html="hero_title">O jardim <em>secreto</em> de Loures</h1>
-   <p class="sub rv" data-i18n="hero_sub">Restaurante · Bar · Esplanadas</p>
-   <div class="ctas rv">
-    <button class="btn js-reserve" type="button" data-i18n="hero_cta1">Reservar mesa</button>
-    <a class="btn ghost" href="#eventos" data-i18n="hero_cta2">Eventos &amp; Casamentos</a>
-   </div>
+<nav class="menu" id="menu" aria-hidden="true" inert>
+  <ol>
+    <li><a href="#inicio"><small>01</small><span data-t="m1">Início</span></a></li>
+    <li><a href="#jardim"><small>02</small><span data-t="m2">O jardim</span></a></li>
+    <li><a href="#mesa"><small>03</small><span data-t="m3">À mesa</span></a></li>
+    <li><a href="#ementa"><small>04</small><span data-t="m4">Ementa</span></a></li>
+    <li><a href="#bar"><small>05</small><span data-t="m5">Bar &amp; cocktails</span></a></li>
+    <li><a href="#datas"><small>06</small><span data-t="m6">Datas especiais</span></a></li>
+    <li><a href="#eventos"><small>07</small><span data-t="m7">Eventos &amp; casamentos</span></a></li>
+    <li><a href="#dresscode"><small>08</small><span data-t="m8">Dress code</span></a></li>
+    <li><a href="#galeria"><small>09</small><span data-t="m9">Galeria</span></a></li>
+    <li><a href="#chegar"><small>10</small><span data-t="m10">Morada e horário</span></a></li>
+  </ol>
+  <div class="menu-info">
+    <p>Rua Comandante Sacadura Cabral 34<br>2660-071 Loures</p>
+    <p><span data-t="h_week">Terça a quinta</span> · 11:00 — 00:00<br><span data-t="h_end">Sexta e sábado</span> · 11:00 — 01:00</p>
+    <p class="langs"><button data-lang="pt">PT</button><span>/</span><button data-lang="en">EN</button></p>
   </div>
-  <a class="scroll" href="#espaco"><span class="sr" data-i18n="scroll">Descer</span></a>
- </section>
+</nav>
 
- <section id="espaco">
-  <div class="wrap">
-   <div class="intro">
-    <div class="rv">
-     <p class="eyebrow" data-i18n="esp_eye">O Espaço</p>
-     <h2 data-i18n="esp_title">Um jardim para ficar</h2>
-     <!-- CONFIRMAR: texto de apresentação com o cliente -->
-     <p class="lead" data-i18n="esp_text">Na Quinta da Piedade, em Loures, o Diversus é um jardim escondido onde se almoça, janta e prolonga a noite entre esplanadas, árvores e luz suave. Um lugar para chegar com calma e ficar sem pressa.</p>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="door"><img src="img/hero.webp" alt="Mesas postas no jardim do Diversus, entre plantas e luz natural" fetchpriority="high"></div>
+  <div class="hero-txt">
+    <div class="wm"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></div>
+    <h1 data-t="hero_line">O jardim secreto de Loures.</h1>
+    <p class="meta"><span data-t="hero_meta">Restaurante · Bar · Esplanadas</span><span id="estado"></span></p>
+  </div>
+  <p class="side" aria-hidden="true">LOURES · 2025</p>
+</section>
+
+<section class="sec split" id="jardim">
+  <div class="arch rv"><img src="img/jardim.webp" alt="Sala do Diversus aberta para o jardim, com mesas de toalha branca" loading="lazy"></div>
+  <div class="txt rv">
+    <p class="eyebrow"><b>02</b><span data-t="j_eye">O jardim</span></p>
+    <h2 data-t="j_title">Gastronomia, natureza e a arte de bem receber.</h2>
+    <p class="lead" data-t="j_lead">Mais do que um restaurante: um espaço pensado para conforto, tranquilidade e momentos memoráveis.</p>
+    <p data-t="j_p">Rodeado por mais de 800 plantas, o Diversus é um verdadeiro refúgio onde a calma e a boa energia fazem parte da experiência.</p>
+    <div class="facts"><div><strong>800+</strong><span data-t="f1">plantas</span></div><div><strong>2025</strong><span data-t="f2">desde julho</span></div><div><strong>60</strong><span data-t="f3">gins</span></div></div>
+    <p class="sign">Diversus.</p>
+  </div>
+</section>
+
+<figure class="wide"><img src="img/esplanada.webp" alt="Esplanada com chapéu de palha, sofás e plantas" loading="lazy"><figcaption data-t="wide">Fique o tempo que quiser.</figcaption></figure>
+
+<section class="sec" id="mesa">
+  <header class="head rv"><p class="eyebrow"><b>03</b><span data-t="mesa_eye">À mesa</span></p><h2 data-t="mesa_title">Da nossa cozinha</h2><p class="sub" data-t="mesa_sub">Cada prato preparado com dedicação, qualidade e atenção ao detalhe.</p></header>
+  <!-- CONFIRMAR: nomes dos pratos com o cliente (fotos do Instagram) -->
+  <div class="dishes snap" data-dots>
+    <article class="rv"><div class="ph"><img src="img/polvo.webp" alt="Polvo com grelos e batata" loading="lazy"></div><h3 data-t="d1">Polvo</h3><p data-t="d1p">Com grelos e batata, servido no jardim.</p></article>
+    <article class="rv"><div class="ph"><img src="img/bacalhau.webp" alt="Prato do chef com espinafres" loading="lazy"></div><h3 data-t="d2">Prato do chef</h3><p data-t="d2p">Sabores da casa, com apresentação cuidada.</p></article>
+    <article class="rv"><div class="ph"><img src="img/bife.webp" alt="Bife com ovo e molho" loading="lazy"></div><h3 data-t="d3">Bife com ovo</h3><p data-t="d3p">Um clássico português, à maneira do Diversus.</p></article>
+    <article class="rv"><div class="ph"><img src="img/sobremesa.webp" alt="Sobremesa com morangos e chocolate" loading="lazy"></div><h3 data-t="d4">Sobremesas</h3><p data-t="d4p">Para terminar devagar, ao ar livre.</p></article>
+  </div>
+</section>
+
+<section class="sec carta" id="ementa">
+  <header class="head rv"><p class="eyebrow"><b>04</b><span data-t="men_eye">Ementa</span></p><h2><em data-t="men_title">A carta</em></h2></header>
+  <!-- CONFIRMAR: substituir pela carta real -->
+  <div class="tabs" role="tablist" id="tabs" aria-label="Ementa"></div>
+  <ul class="list rv" id="menuPanel" role="tabpanel" tabindex="0"></ul>
+  <p class="hint" data-t="men_note">Exemplo — a substituir pela carta real</p>
+</section>
+
+<section class="sec bar-sec" id="bar">
+  <div class="split rev">
+    <div class="arch rv"><img src="img/barman.webp" alt="Barman a preparar um cocktail no balcão" loading="lazy"></div>
+    <div class="txt rv">
+      <p class="eyebrow"><b>05</b><span data-t="bar_eye">Bar &amp; cocktails</span></p>
+      <h2 data-t="bar_title">Vários sabores, uma só regra: apreciar com moderação.</h2>
+      <p data-t="bar_p">Cocktails de fruta fresca, sangria e mais de 60 gins diferentes.</p>
+      <p class="sign" data-t="bar_sign">Já escolheu o seu?</p>
     </div>
-    <figure class="rv"><img data-img="jardim1" loading="lazy" alt=""></figure>
-   </div>
-   <div class="grid3">
-    <article class="card rv"><figure><img data-img="jardim2" loading="lazy" alt=""></figure><div class="in"><h3 data-i18n="c1_t">Restaurante</h3><p data-i18n="c1_p">Cozinha para almoços e jantares sem pressa, à mesa no jardim ou no interior.</p></div></article>
-    <article class="card rv"><figure><img data-img="bar" loading="lazy" alt=""></figure><div class="in"><h3 data-i18n="c2_t">Bar &amp; Cocktails</h3><p data-i18n="c2_p">Cocktails, vinhos e bebidas para o fim de tarde e para as noites de fim de semana.</p></div></article>
-    <article class="card rv"><figure><img data-img="jardim3" loading="lazy" alt=""></figure><div class="in"><h3 data-i18n="c3_t">Esplanadas e Jardim</h3><p data-i18n="c3_p">Várias esplanadas rodeadas de verde — o coração do Diversus.</p></div></article>
-   </div>
   </div>
- </section>
+  <div class="cocktails snap" data-dots id="cocktails"></div>
+</section>
 
- <section id="ementa" class="alt">
-  <div class="wrap">
-   <div class="head rv">
-    <p class="eyebrow" data-i18n="men_eye">Ementa</p>
-    <h2 data-i18n="men_title">À mesa no jardim</h2>
-    <svg class="orn" aria-hidden="true"><use href="#orn"/></svg>
-   </div>
-   <div class="tabs" role="tablist" id="tabs" aria-label="Ementa"></div>
-   <!-- CONFIRMAR: carta real e preços com o cliente -->
-   <div class="menu rv" id="menuPanel" role="tabpanel" tabindex="0"></div>
-   <p class="note" data-i18n="men_note">Exemplo — a substituir pela carta real</p>
-  </div>
- </section>
+<section class="sec" id="datas">
+  <header class="head rv"><p class="eyebrow"><b>06</b><span data-t="sd_eye">Datas especiais</span></p><h2 data-t="sd_title">Noites com lugares limitados</h2><p class="sub" data-t="sd_sub">Os jantares especiais esgotam depressa.</p></header>
+  <div class="dates snap" id="sdList" data-dots></div>
+</section>
 
- <section id="datas">
-  <div class="wrap">
-   <div class="head rv">
-    <p class="eyebrow" data-i18n="sd_eye">Datas Especiais</p>
-    <h2 data-i18n="sd_title">Jantares com lugares limitados</h2>
-    <p class="lead" data-i18n="sd_lead">Menus fechados para as noites mais especiais do ano. Os lugares esgotam — reserve com antecedência.</p>
-   </div>
-   <div class="sd" id="sdList"></div>
-  </div>
- </section>
-
- <section id="eventos" class="alt">
-  <div class="wrap">
-   <div class="head rv">
-    <p class="eyebrow" data-i18n="ev_eye">Eventos &amp; Casamentos</p>
-    <h2 data-i18n="ev_title">O seu dia, no nosso jardim</h2>
-    <p class="lead" data-i18n="ev_lead">Casamentos, batizados, aniversários e eventos corporativos num espaço amplo, com jardim e esplanadas.</p>
-   </div>
-   <!-- CONFIRMAR: dados do espaço de eventos (fonte: listagem pública Casamentos.pt) e se é o mesmo proprietário -->
-   <div class="ev">
+<section class="sec" id="eventos">
+  <header class="head rv"><p class="eyebrow"><b>07</b><span data-t="ev_eye">Eventos &amp; casamentos</span></p><h2 data-t="ev_title">O seu dia, no nosso jardim</h2><p class="sub" data-t="ev_sub">Casamentos, batizados, aniversários e eventos de empresa.</p></header>
+  <!-- CONFIRMAR: dados do espaço de eventos (listagem pública Casamentos.pt) e se é o mesmo proprietário -->
+  <div class="ev">
     <div class="rv">
-     <h3 data-i18n="ev_sp">Espaços</h3>
-     <ul class="list" id="evSpaces"></ul>
-     <h3 style="margin-top:2rem" data-i18n="ev_sv">Serviços</h3>
-     <div class="chips" id="evServices"></div>
-     <p class="lead" style="margin-top:1.4rem" data-i18n="ev_price">Orçamento sob consulta. Possibilidade de alugar apenas o espaço.</p>
-     <div class="mini" id="evGal"></div>
+      <div class="ev-ph" id="evPh"></div>
+      <ul class="feat" id="evSpaces"></ul>
+      <div class="chips" id="evServices"></div>
+      <p class="note" data-t="ev_price">Orçamento sob consulta.</p>
     </div>
     <form class="f rv" id="fEvent" novalidate>
-     <h3 data-i18n="fe_t">Pedido de orçamento</h3>
-     <div class="row two">
-      <div class="fld"><label for="e_nome" data-i18n="f_nome">Nome</label><input id="e_nome" name="nome" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
-      <div class="fld"><label for="e_tel" data-i18n="f_tel">Telefone</label><input id="e_tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" aria-live="polite"></span></div>
-     </div>
-     <div class="row two">
-      <div class="fld"><label for="e_tipo" data-i18n="f_tipo">Tipo de evento</label><select id="e_tipo" name="tipo" required></select><span class="err" aria-live="polite"></span></div>
-      <div class="fld"><label for="e_data" data-i18n="f_dataprev">Data prevista</label><input id="e_data" name="data" type="date"><span class="err" aria-live="polite"></span></div>
-     </div>
-     <div class="fld"><label for="e_conv" data-i18n="f_conv">N.º de convidados (aprox.)</label><input id="e_conv" name="conv" type="number" min="1" max="500" inputmode="numeric" required><span class="err" aria-live="polite"></span></div>
-     <div class="fld"><label for="e_msg" data-i18n="f_msg">Mensagem</label><textarea id="e_msg" name="msg" rows="3"></textarea></div>
-     <button class="btn" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg><span data-i18n="fe_send">Pedir orçamento por WhatsApp</span></button>
-     <p class="hint" data-i18n="f_hint">Abre o WhatsApp com a mensagem pronta. Nada é enviado sem a sua confirmação.</p>
+      <h3 data-t="fe_t">Pedido de orçamento</h3>
+      <div class="row">
+        <div class="fld"><label for="e_nome" data-t="f_nome">Nome</label><input id="e_nome" autocomplete="name"><span class="err" aria-live="polite"></span></div>
+        <div class="fld"><label for="e_tel" data-t="f_tel">Telefone</label><input id="e_tel" type="tel" inputmode="tel" autocomplete="tel"><span class="err" aria-live="polite"></span></div>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="e_tipo" data-t="f_tipo">Tipo de evento</label><select id="e_tipo"></select><span class="err" aria-live="polite"></span></div>
+        <div class="fld"><label for="e_data" data-t="f_dataprev">Data prevista</label><input id="e_data" type="date"><span class="err" aria-live="polite"></span></div>
+      </div>
+      <div class="fld"><label for="e_conv" data-t="f_conv">N.º de convidados (aprox.)</label><input id="e_conv" type="number" min="1" max="500" inputmode="numeric"><span class="err" aria-live="polite"></span></div>
+      <div class="fld"><label for="e_msg" data-t="f_msg">Mensagem</label><textarea id="e_msg" rows="3"></textarea></div>
+      <button class="btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg><span data-t="fe_send">Pedir orçamento por WhatsApp</span></button>
+      <p class="tiny" data-t="f_hint">Abre o WhatsApp com a mensagem pronta.</p>
     </form>
-   </div>
   </div>
- </section>
+</section>
 
- <section id="dresscode">
-  <div class="wrap">
-   <div class="poster rv">
-    <p class="eyebrow">Dress Code</p>
-    <h2>Casual Chic</h2>
-    <p class="quote" data-i18n="dc_quote">“Para uma experiência ainda mais especial, solicitamos um traje casual chic.”</p>
-    <p class="eyebrow" style="margin-bottom:1.4rem" data-i18n="dc_not">Não é permitido</p>
-    <div class="icons">
-     <figure><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 14l-8 4-4 14 5 2 3-8v26h24V26l3 8 5-2-4-14-8-4c-1 3-4 5-8 5s-7-2-8-5z" fill="none" stroke="#1d2a22" stroke-width="2" stroke-linejoin="round"/><path d="M32 19v31" stroke="#1d2a22" stroke-width="1.5"/><use href="#no"/></svg><figcaption data-i18n="dc1">Fato de treino</figcaption></figure>
-     <figure><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M16 38c0-10 7-17 16-17s16 7 16 17zM48 38h8c0 2-3 4-8 4H16v-4" fill="none" stroke="#1d2a22" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="20" r="1.6" fill="#1d2a22"/><use href="#no"/></svg><figcaption data-i18n="dc2">Bonés</figcaption></figure>
-     <figure><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 36c0-8 2-14 10-14s10 6 10 14M10 38c4-3 12-4 22-4s18 1 22 4c-4 3-12 4-22 4s-18-1-22-4z" fill="none" stroke="#1d2a22" stroke-width="2" stroke-linejoin="round"/><use href="#no"/></svg><figcaption data-i18n="dc3">Chapéus</figcaption></figure>
-     <figure><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 40c0-10 6-18 14-18s14 8 14 18zM16 40h32v6H16z" fill="none" stroke="#1d2a22" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="18" r="4" fill="none" stroke="#1d2a22" stroke-width="2"/><use href="#no"/></svg><figcaption data-i18n="dc4">Gorros</figcaption></figure>
-     <figure><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 18c5 0 7 5 7 14s-1 16-7 16-7-7-7-16 2-14 7-14zM44 18c5 0 7 5 7 14s-1 16-7 16-7-7-7-16 2-14 7-14z" fill="none" stroke="#1d2a22" stroke-width="2"/><path d="M20 24l-5 8M20 24l5 8M44 24l-5 8M44 24l5 8" stroke="#1d2a22" stroke-width="1.6"/><use href="#no"/></svg><figcaption data-i18n="dc5">Chinelos</figcaption></figure>
-     <figure><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 20h28l3 24H35l-3-12-3 12H15z" fill="none" stroke="#1d2a22" stroke-width="2" stroke-linejoin="round"/><path d="M18 25h28" stroke="#1d2a22" stroke-width="1.5"/><use href="#no"/></svg><figcaption data-i18n="dc6">Calções</figcaption></figure>
+<section class="sec" id="dresscode">
+  <div class="dress">
+    <div class="frame rv"><img src="img/dresscode.webp" alt="Cartaz do dress code casual chic do Diversus" loading="lazy" data-zoom></div>
+    <div class="txt rv">
+      <p class="eyebrow" style="justify-content:flex-start"><b>08</b><span>Dress code</span></p>
+      <h2>Casual <em>chic</em></h2>
+      <p class="quote" data-t="dc_q">“Para uma experiência ainda mais especial, solicitamos um traje casual chic.”</p>
+      <p class="eyebrow" style="justify-content:flex-start" data-t="dc_not">Não é permitido</p>
+      <ul class="no">
+        <li data-t="dc1">Fato de treino</li><li data-t="dc2">Bonés</li><li data-t="dc3">Chapéus</li>
+        <li data-t="dc4">Gorros</li><li data-t="dc5">Chinelos</li><li data-t="dc6">Calções</li>
+      </ul>
+      <p class="thanks" data-t="dc_thanks">Agradecemos a preferência e compreensão.</p>
     </div>
-    <svg class="orn" aria-hidden="true" style="color:#C8A15A"><use href="#orn"/></svg>
-    <p class="thanks" data-i18n="dc_thanks">Agradecemos a preferência e compreensão. Juntos, tornamos a sua visita ainda mais especial.</p>
-   </div>
   </div>
- </section>
+</section>
 
- <section id="galeria" class="alt">
-  <div class="wrap">
-   <div class="head rv"><p class="eyebrow" data-i18n="gal_eye">Galeria</p><h2 data-i18n="gal_title">Momentos no jardim</h2></div>
-   <div class="gal rv" id="gal"></div>
-  </div>
- </section>
+<section class="sec" id="galeria">
+  <header class="head rv"><p class="eyebrow"><b>09</b><span data-t="gal_eye">Galeria</span></p><h2 data-t="gal_title">Momentos no jardim</h2></header>
+  <div class="grid snap" id="grid" data-dots></div>
+</section>
 
- <section id="contactos">
-  <div class="wrap">
-   <div class="head rv"><p class="eyebrow" data-i18n="ct_eye">Contactos</p><h2 data-i18n="ct_title">Visite-nos</h2></div>
-   <div class="ct">
-    <div class="rv">
-     <dl>
-      <dt data-i18n="ct_addr">Morada</dt><dd id="addr"></dd>
-      <dt data-i18n="ct_hours">Horário</dt><dd><ul class="hours" id="hours"></ul><span class="status" id="status" role="status"></span></dd>
-      <dt data-i18n="ct_res">Reservas</dt><dd data-i18n="ct_res_t">Apenas por WhatsApp</dd>
-     </dl>
-     <div class="acts">
-      <a class="btn" id="waBtn" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
-      <a class="btn ghost" id="telBtn" data-i18n="ct_call">Ligar</a>
-      <button class="btn ghost" id="copyBtn" type="button" data-i18n="ct_copy">Copiar morada</button>
-      <a class="btn ghost" id="mapsBtn" target="_blank" rel="noopener" data-i18n="ct_maps">Abrir no Google Maps</a>
-     </div>
-     <div class="soc"><a id="igL" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#ig"/></svg></a><a id="fbL" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#fb"/></svg></a></div>
+<section class="sec" id="chegar">
+  <header class="head rv"><p class="eyebrow"><b>10</b><span data-t="loc_eye">Morada e horário</span></p><h2 data-t="loc_title">Em Loures, à sua espera</h2></header>
+  <div class="loc">
+    <div class="map rv"><iframe title="Mapa: Diversus Garden Lounge, Loures" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Comandante+Sacadura+Cabral+34+Loures&amp;output=embed"></iframe></div>
+    <div class="info rv">
+      <p data-t="loc_text">Na Quinta da Piedade, a poucos minutos de Lisboa.</p>
+      <address>Rua Comandante Sacadura Cabral n.º 34<br>Quinta da Piedade, 2660-071 Loures<br><span data-t="loc_res">Reservas só por WhatsApp</span> · 935 321 737</address>
+      <table id="horario"></table>
+      <div class="acts">
+        <button class="btn ghost" id="copyBtn" type="button" data-t="copy">Copiar morada</button>
+        <a class="btn ghost" id="mapsBtn" target="_blank" rel="noopener" data-t="maps">Google Maps</a>
+        <a class="btn ghost" href="https://www.instagram.com/diversusgardenlounge/" target="_blank" rel="noopener">Instagram</a>
+      </div>
     </div>
-    <div class="map rv"><iframe id="mapFrame" title="Mapa — Diversus Garden Lounge" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
-   </div>
   </div>
- </section>
+</section>
 </main>
 
-<footer>
- <div class="wrap">
-  <a class="logo" href="#top"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></a>
-  <p id="fAddr"></p>
-  <div class="soc"><a class="js-ig" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#ig"/></svg></a><a class="js-fb" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#fb"/></svg></a></div>
-  <p data-i18n="ft_dev">Desenvolvido por Franco Brito</p>
-  <p><a href="tel:+351911185716">911 185 716</a> · <a href="mailto:francobrito2010@gmail.com">francobrito2010@gmail.com</a></p>
-  <p class="demo" data-i18n="ft_demo">Proposta de demonstração criada por Franco Brito — não é o site oficial.</p>
- </div>
+<footer class="foot">
+  <img class="fbg" src="img/foot.webp" alt="" loading="lazy">
+  <div class="wm"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></div>
+  <p class="line" data-t="foot_line">Aqui, cada detalhe foi pensado para que volte.</p>
+  <p class="small">Rua Comandante Sacadura Cabral 34 · Loures<br><a href="https://www.instagram.com/diversusgardenlounge/" target="_blank" rel="noopener">Instagram @diversusgardenlounge</a> · <a href="https://www.facebook.com/search/top?q=Diversus%20Garden%20Lounge" target="_blank" rel="noopener">Facebook</a></p>
+  <p class="small"><a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener" data-t="f_livro">Livro de Reclamações</a></p>
+  <p class="credit"><span data-t="f_demo">Proposta de demonstração criada por Franco Brito — não é o site oficial.</span><br><span data-t="f_dev">Design e desenvolvimento</span> Franco Brito · <a href="tel:+351911185716">911 185 716</a> · <a href="mailto:francobrito2010@gmail.com">francobrito2010@gmail.com</a></p>
 </footer>
 
-<a class="wa-float js-reserve" href="#" aria-label="Reservar por WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<div class="seal" aria-hidden="true">✦ Demo · Franco Brito</div>
 
-<!-- Modal de reserva -->
-<dialog class="modal" id="resModal" aria-labelledby="resT">
- <form class="f" id="fRes" novalidate>
-  <button class="lbx" type="button" data-close aria-label="Fechar">×</button>
-  <h3 id="resT" data-i18n="fr_t">Reservar mesa</h3>
-  <div class="fld"><label for="r_nome" data-i18n="f_nome">Nome</label><input id="r_nome" name="nome" autocomplete="name" required><span class="err" aria-live="polite"></span></div>
-  <div class="row two">
-   <div class="fld"><label for="r_data" data-i18n="f_data">Data</label><input id="r_data" name="data" type="date" required><span class="err" aria-live="polite"></span></div>
-   <div class="fld"><label for="r_hora" data-i18n="f_hora">Hora</label><select id="r_hora" name="hora" required></select><span class="err" aria-live="polite"></span></div>
-  </div>
-  <div class="alert" id="sdAlert" hidden role="alert"></div>
-  <div class="row two">
-   <div class="fld"><label for="r_pax" data-i18n="f_pax">N.º de pessoas</label><input id="r_pax" name="pax" type="number" min="1" max="12" value="2" inputmode="numeric" required><span class="err" aria-live="polite"></span></div>
-   <div class="fld"><label for="r_zona" data-i18n="f_zona">Zona</label><select id="r_zona" name="zona"></select></div>
-  </div>
-  <div class="alert" id="paxAlert" hidden></div>
-  <div class="fld"><label for="r_obs" data-i18n="f_obs">Observações</label><textarea id="r_obs" name="obs" rows="2"></textarea></div>
-  <label class="chk"><input type="checkbox" id="r_dc" name="dc" required><span data-i18n-html="f_dc">Li o <a href="#dresscode" data-close>dress code</a> (casual chic) e aceito-o.</span></label>
-  <span class="err" id="dcErr" aria-live="polite"></span>
-  <button class="btn" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg><span data-i18n="fr_send">Enviar pedido por WhatsApp</span></button>
-  <p class="hint" data-i18n="f_hint">Abre o WhatsApp com a mensagem pronta. Nada é enviado sem a sua confirmação.</p>
- </form>
+<nav class="bar" aria-label="Contacto">
+  <a href="tel:+351216067257" data-t="b_call">Ligar</a><!-- CONFIRMAR: fixo 216 067 257 visto nos posts -->
+  <button class="main js-reserve" type="button" data-t="b_book">Reservar</button>
+  <a id="goBtn" target="_blank" rel="noopener" data-t="b_go">Chegar</a>
+</nav>
+
+<div class="box" id="box" role="dialog" aria-modal="true" aria-label="Galeria" hidden>
+  <button class="x" aria-label="Fechar">×</button>
+  <div class="track" id="track"></div>
+  <button class="nav p" aria-label="Anterior">‹</button>
+  <button class="nav n" aria-label="Seguinte">›</button>
+</div>
+
+<dialog class="res" id="resModal" aria-labelledby="resT">
+  <form class="f" id="fRes" novalidate>
+    <button class="x" type="button" data-close aria-label="Fechar">×</button>
+    <h3 id="resT" data-t="fr_t">Reservar mesa</h3>
+    <div class="fld"><label for="r_nome" data-t="f_nome">Nome</label><input id="r_nome" autocomplete="name"><span class="err" aria-live="polite"></span></div>
+    <div class="row">
+      <div class="fld"><label for="r_data" data-t="f_data">Data</label><input id="r_data" type="date"><span class="err" aria-live="polite"></span></div>
+      <div class="fld"><label for="r_hora" data-t="f_hora">Hora</label><select id="r_hora"></select><span class="err" aria-live="polite"></span></div>
+    </div>
+    <div class="alert" id="sdAlert" hidden role="alert"></div>
+    <div class="row">
+      <div class="fld"><label for="r_pax" data-t="f_pax">N.º de pessoas</label><input id="r_pax" type="number" min="1" max="12" value="2" inputmode="numeric"><span class="err" aria-live="polite"></span></div>
+      <div class="fld"><label for="r_zona" data-t="f_zona">Zona</label><select id="r_zona"></select></div>
+    </div>
+    <div class="alert" id="paxAlert" hidden></div>
+    <div class="fld"><label for="r_obs" data-t="f_obs">Observações</label><textarea id="r_obs" rows="2"></textarea></div>
+    <label class="chk"><input type="checkbox" id="r_dc"><span data-th="f_dc"></span></label>
+    <span class="err" id="dcErr" aria-live="polite"></span>
+    <button class="btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg><span data-t="fr_send">Enviar pedido por WhatsApp</span></button>
+    <p class="tiny" data-t="f_hint">Abre o WhatsApp com a mensagem pronta.</p>
+  </form>
 </dialog>
-
-<dialog id="lb" aria-label="Galeria">
- <div class="lb"><figure><img id="lbImg" alt=""><p id="lbCap"></p></figure></div>
- <button class="lbx" type="button" data-close aria-label="Fechar">×</button>
- <button class="lbn p" type="button" id="lbPrev" aria-label="Anterior">‹</button>
- <button class="lbn n" type="button" id="lbNext" aria-label="Seguinte">›</button>
-</dialog>
-
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></symbol></svg>
 
 <script>
 /* =====================================================================
    CONFIG — tudo o que é editável está aqui.
    ===================================================================== */
 const CONFIG = {
-  whatsapp: "351935321737",              // só dígitos, com indicativo
-  phoneDisplay: "935 321 737",
+  whatsapp: "351935321737",
   address: "Rua Comandante Sacadura Cabral n.º 34, Quinta da Piedade, 2660-071 Loures",
   mapsLink: "https://www.google.com/maps/search/?api=1&query=Diversus+Garden+Lounge+Rua+Comandante+Sacadura+Cabral+34+Loures",
-  mapsEmbed: "https://www.google.com/maps?q=Rua+Comandante+Sacadura+Cabral+34+Loures&output=embed",
-  instagram: "https://www.instagram.com/diversusgardenlounge/",
-  facebook: "https://www.facebook.com/search/top?q=Diversus%20Garden%20Lounge", // CONFIRMAR: URL exato da página
   timezone: "Europe/Lisbon",
-  maxPax: 12,
-  slotMinutes: 30,          // intervalo das horas no formulário
-  lastSlotBeforeClose: 60,  // última reserva X minutos antes de fechar
-  /* Horário: 0=Domingo … 6=Sábado. null = encerrado. "25:00" = 01:00 do dia seguinte.
-     CONFIRMAR: domingo e segunda não constam no perfil. */
+  maxPax: 12, slotMinutes: 30, lastSlotBeforeClose: 60,
+  /* 0=Domingo … 6=Sábado. null = encerrado. "25:00" = 01:00 do dia seguinte. (Cartaz de horário do Instagram) */
   hours: { 0:null, 1:null, 2:["11:00","24:00"], 3:["11:00","24:00"], 4:["11:00","24:00"], 5:["11:00","25:00"], 6:["11:00","25:00"] },
 
-  /* Datas especiais: mude status para "open" ou "soldout" e a página atualiza sozinha.
-     CONFIRMAR: datas, menus e estado com o cliente. */
+  /* Datas especiais: mude status para "open" ou "soldout" e a página atualiza sozinha. */
   SPECIAL_DATES: [
-    { id:"natal", date:"2026-12-24", status:"soldout",
-      title:{pt:"Jantar de Natal", en:"Christmas Dinner"},
-      text:{pt:"Menu fechado de Natal, com lugares limitados.", en:"Set Christmas menu with limited seats."},
-      menu:null },
-    { id:"reveillon", date:"2026-12-31", status:"open",
-      title:{pt:"Réveillon 2026/27 — Na Mesa", en:"New Year's Eve 2026/27 — At the Table"},
-      text:{pt:"Exemplo de menu (a confirmar):", en:"Sample menu (to be confirmed):"},
-      menu:{pt:["Entrada: pão, azeitonas, queijo, paté, salgados, requeijão com doce de abóbora e gambas à guilho","Prato de peixe","Prato de carne","Sobremesa: panna cotta"],
-            en:["Starter: bread, olives, cheese, pâté, savouries, requeijão with pumpkin jam and garlic prawns","Fish course","Meat course","Dessert: panna cotta"]} }
+    { id:"reveillon", date:"2026-12-31", status:"soldout", poster:"img/reveillon.webp", price:"85 €",
+      title:{pt:"Réveillon 2026/27 · Na Mesa", en:"New Year's Eve 2026/27 · At the Table"},
+      text:{pt:"Menu fechado com bebidas incluídas, buffet de sobremesas, espumante e passas à meia-noite. Encerramos às 02:00.", en:"Set menu with drinks included, dessert buffet, sparkling wine and raisins at midnight. We close at 2am."},
+      menu:{pt:["Entrada · pão, queijo, paté, salgados e gambas à guilho","Peixe · lombo de salmão com molho de maracujá","Carne · bochechas de porco preto no forno","Sobremesa · panna cotta de frutos vermelhos"],
+            en:["Starter · bread, cheese, pâté, savouries and garlic prawns","Fish · salmon loin with passion fruit sauce","Meat · oven-baked black pork cheeks","Dessert · red berry panna cotta"]} },
+    { id:"namorados", date:"2027-02-14", status:"open", poster:null, price:"",   // CONFIRMAR: data, menu e preço
+      title:{pt:"Dia dos Namorados", en:"Valentine's Day"},
+      text:{pt:"Celebre o amor no jardim. Menu especial a anunciar.", en:"Celebrate love in the garden. Special menu to be announced."}, menu:null }
   ],
 
-  /* Imagens: substitua os ficheiros em assets/img/ (ou mude o caminho aqui). */
-  IMAGES: {
-    hero:{src:"assets/img/hero.svg", alt:{pt:"Jardim do Diversus ao anoitecer", en:"Diversus garden at dusk"}},
-    jardim1:{src:"assets/img/jardim-01.svg", alt:{pt:"Mesas no jardim entre árvores", en:"Tables in the garden among trees"}},
-    jardim2:{src:"assets/img/jardim-02.svg", alt:{pt:"Mesa posta no restaurante", en:"Set table at the restaurant"}},
-    jardim3:{src:"assets/img/jardim-03.svg", alt:{pt:"Esplanada rodeada de verde", en:"Terrace surrounded by greenery"}},
-    bar:{src:"assets/img/bar-01.svg", alt:{pt:"Cocktails no balcão do bar", en:"Cocktails on the bar counter"}},
-    events:[
-      {src:"assets/img/evento-01.svg", alt:{pt:"Salão preparado para casamento", en:"Hall set for a wedding"}},
-      {src:"assets/img/evento-02.svg", alt:{pt:"Tenda exterior iluminada", en:"Lit outdoor marquee"}},
-      {src:"assets/img/evento-03.svg", alt:{pt:"Pista de dança do salão", en:"Hall dance floor"}}
-    ],
-    gallery:[
-      {src:"assets/img/galeria-01.svg", alt:{pt:"Vista geral do jardim", en:"Overview of the garden"}},
-      {src:"assets/img/galeria-02.svg", alt:{pt:"Detalhe de cocktail", en:"Cocktail detail"}},
-      {src:"assets/img/galeria-03.svg", alt:{pt:"Prato servido no jardim", en:"Dish served in the garden"}},
-      {src:"assets/img/galeria-04.svg", alt:{pt:"Luzes na esplanada à noite", en:"Terrace lights at night"}},
-      {src:"assets/img/galeria-05.svg", alt:{pt:"Interior do restaurante", en:"Restaurant interior"}},
-      {src:"assets/img/galeria-06.svg", alt:{pt:"Jantar de grupo na esplanada", en:"Group dinner on the terrace"}}
-    ]
-  },
+  GALLERY: ["g-01","g-02","g-03","g-04","g-05","g-06","g-07","g-08","g-09","g-10","g-11","g-12"],
+  GALLERY_ALT: {pt:"Diversus Garden Lounge — momento no jardim", en:"Diversus Garden Lounge — a moment in the garden"},
+  COCKTAILS: ["c-1","c-2","c-3","c-4","c-5"],
+  EVENTS_IMG: ["ev-2","ev-1","ev-3"],
 
   /* Ementa — EXEMPLO a substituir pela carta real. price "" = mostra "—". */
   MENU: [
-    { tab:{pt:"Entradas",en:"Starters"}, items:[
-      {n:{pt:"Pão, azeitonas e manteiga",en:"Bread, olives and butter"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Tábua de queijos e enchidos",en:"Cheese and charcuterie board"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Gambas à guilho",en:"Garlic prawns"}, d:{pt:"Exemplo",en:"Sample"}, price:""} ]},
-    { tab:{pt:"Pratos",en:"Mains"}, items:[
-      {n:{pt:"Prato de peixe do dia",en:"Fish of the day"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Prato de carne",en:"Meat dish"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Opção vegetariana",en:"Vegetarian option"}, d:{pt:"Exemplo",en:"Sample"}, price:""} ]},
-    { tab:{pt:"Sobremesas",en:"Desserts"}, items:[
-      {n:{pt:"Panna cotta",en:"Panna cotta"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Sobremesa da casa",en:"House dessert"}, d:{pt:"Exemplo",en:"Sample"}, price:""} ]},
-    { tab:{pt:"Cocktails & Bebidas",en:"Cocktails & Drinks"}, items:[
-      {n:{pt:"Cocktail de assinatura",en:"Signature cocktail"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Gin tónico",en:"Gin & tonic"}, d:{pt:"Exemplo",en:"Sample"}, price:""},
-      {n:{pt:"Vinhos a copo",en:"Wines by the glass"}, d:{pt:"Exemplo",en:"Sample"}, price:""} ]}
+    { tab:{pt:"Entradas",en:"Starters"}, items:[{pt:"Pão, azeitonas e manteiga",en:"Bread, olives and butter"},{pt:"Tábua de queijos",en:"Cheese board"},{pt:"Gambas à guilho",en:"Garlic prawns"}]},
+    { tab:{pt:"Pratos",en:"Mains"}, items:[{pt:"Polvo com grelos",en:"Octopus with turnip greens"},{pt:"Peixe do dia",en:"Fish of the day"},{pt:"Bife com ovo",en:"Steak with egg"}]},
+    { tab:{pt:"Sobremesas",en:"Desserts"}, items:[{pt:"Panna cotta",en:"Panna cotta"},{pt:"Sobremesa da casa",en:"House dessert"}]},
+    { tab:{pt:"Cocktails & gins",en:"Cocktails & gins"}, items:[{pt:"Cocktail de fruta fresca",en:"Fresh fruit cocktail"},{pt:"Sangria",en:"Sangria"},{pt:"Gin tónico (60 gins)",en:"Gin & tonic (60 gins)"}]}
   ],
 
-  /* Eventos — CONFIRMAR todos os dados com o cliente */
   EVENTS: {
     spaces:{pt:["Salão amplo com pista de dança","Tenda exterior (aprox. 200 pessoas)","Jardim com cerca de 4.500 m²","Várias esplanadas","Cozinha equipada para catering","Estacionamento privado","Capacidade aprox. 100–220 convidados"],
             en:["Large hall with dance floor","Outdoor marquee (approx. 200 guests)","Garden of about 4,500 m²","Several terraces","Kitchen equipped for catering","Private parking","Capacity approx. 100–220 guests"]},
-    services:{pt:["Decoração","Luz e som","Aluguer de mobiliário","Música","Copo-de-água","Cerimónia"],
-              en:["Decoration","Lighting & sound","Furniture hire","Music","Wedding reception","Ceremony"]},
+    services:{pt:["Decoração","Luz e som","Mobiliário","Música","Copo-de-água","Cerimónia"], en:["Decoration","Lighting & sound","Furniture","Music","Reception","Ceremony"]},
     types:{pt:["Casamento","Batizado","Aniversário","Corporativo","Outro"], en:["Wedding","Christening","Birthday","Corporate","Other"]}
   },
-
   zones:{pt:["Jardim","Interior","Indiferente"], en:["Garden","Indoors","No preference"]},
 
-  /* Textos PT / EN */
   i18n: {
-    pt:{
-      skip:"Saltar para o conteúdo", menu:"Menu", reservar:"Reservar",
-      nav_espaco:"O Espaço", nav_ementa:"Ementa", nav_eventos:"Eventos", nav_datas:"Datas Especiais", nav_dress:"Dress Code", nav_contactos:"Contactos",
-      hero_title:"O jardim <em>secreto</em> de Loures", hero_sub:"Restaurante · Bar · Esplanadas", hero_cta1:"Reservar mesa", hero_cta2:"Eventos & Casamentos", scroll:"Descer",
-      esp_eye:"O Espaço", esp_title:"Um jardim para ficar",
-      esp_text:"Na Quinta da Piedade, em Loures, o Diversus é um jardim escondido onde se almoça, janta e prolonga a noite entre esplanadas, árvores e luz suave. Um lugar para chegar com calma e ficar sem pressa.",
-      c1_t:"Restaurante", c1_p:"Cozinha para almoços e jantares sem pressa, à mesa no jardim ou no interior.",
-      c2_t:"Bar & Cocktails", c2_p:"Cocktails, vinhos e bebidas para o fim de tarde e para as noites de fim de semana.",
-      c3_t:"Esplanadas e Jardim", c3_p:"Várias esplanadas rodeadas de verde — o coração do Diversus.",
-      men_eye:"Ementa", men_title:"À mesa no jardim", men_note:"Exemplo — a substituir pela carta real",
-      sd_eye:"Datas Especiais", sd_title:"Jantares com lugares limitados", sd_lead:"Menus fechados para as noites mais especiais do ano. Os lugares esgotam — reserve com antecedência.",
-      sd_book:"Reservar este jantar", sd_wait:"Lista de espera por WhatsApp", sd_sold:"ESGOTADO", sd_soldfull:"Lotação esgotada",
-      ev_eye:"Eventos & Casamentos", ev_title:"O seu dia, no nosso jardim", ev_lead:"Casamentos, batizados, aniversários e eventos corporativos num espaço amplo, com jardim e esplanadas.",
-      ev_sp:"Espaços", ev_sv:"Serviços", ev_price:"Orçamento sob consulta. Possibilidade de alugar apenas o espaço.",
+    pt:{ nav_carta:"Ementa", m1:"Início", m2:"O jardim", m3:"À mesa", m4:"Ementa", m5:"Bar & cocktails", m6:"Datas especiais", m7:"Eventos & casamentos", m8:"Dress code", m9:"Galeria", m10:"Morada e horário",
+      h_week:"Terça a quinta", h_end:"Sexta e sábado",
+      hero_line:"O jardim secreto de Loures.", hero_meta:"Restaurante · Bar · Esplanadas",
+      j_eye:"O jardim", j_title:"Gastronomia, natureza e a arte de bem receber.", j_lead:"Mais do que um restaurante: um espaço pensado para conforto, tranquilidade e momentos memoráveis.",
+      j_p:"Rodeado por mais de 800 plantas, o Diversus é um verdadeiro refúgio onde a calma e a boa energia fazem parte da experiência — à mesa, no bar ou numa das esplanadas.",
+      f1:"plantas", f2:"desde julho", f3:"gins", wide:"Fique o tempo que quiser.",
+      mesa_eye:"À mesa", mesa_title:"Da nossa cozinha", mesa_sub:"Cada prato preparado com dedicação, qualidade e atenção ao detalhe.",
+      d1:"Polvo", d1p:"Com grelos e batata, servido no jardim.", d2:"Prato do chef", d2p:"Sabores da casa, com apresentação cuidada.", d3:"Bife com ovo", d3p:"Um clássico português, à maneira do Diversus.", d4:"Sobremesas", d4p:"Para terminar devagar, ao ar livre.",
+      men_eye:"Ementa", men_title:"A carta", men_note:"Exemplo — a substituir pela carta real",
+      bar_eye:"Bar & cocktails", bar_title:"Vários sabores, uma só regra: apreciar com moderação.", bar_p:"Cocktails de fruta fresca, sangria e mais de 60 gins diferentes — no balcão ou numa das esplanadas, ao sol ou à luz das velas.", bar_sign:"Já escolheu o seu?",
+      sd_eye:"Datas especiais", sd_title:"Noites com lugares limitados", sd_sub:"Os jantares especiais esgotam depressa. Aqui vê sempre o estado de cada data.",
+      sd_book:"Reservar este jantar", sd_wait:"Lista de espera por WhatsApp", sd_sold:"Esgotado", sd_soldfull:"Lotação esgotada", sd_tba:"Data a confirmar",
+      ev_eye:"Eventos & casamentos", ev_title:"O seu dia, no nosso jardim", ev_sub:"Casamentos, batizados, aniversários e eventos de empresa.", ev_price:"Orçamento sob consulta. Possibilidade de alugar apenas o espaço.",
       fe_t:"Pedido de orçamento", fe_send:"Pedir orçamento por WhatsApp",
       f_nome:"Nome", f_tel:"Telefone", f_tipo:"Tipo de evento", f_dataprev:"Data prevista", f_conv:"N.º de convidados (aprox.)", f_msg:"Mensagem",
       f_data:"Data", f_hora:"Hora", f_pax:"N.º de pessoas", f_zona:"Zona", f_obs:"Observações",
@@ -533,67 +567,62 @@ const CONFIG = {
       f_hint:"Abre o WhatsApp com a mensagem pronta. Nada é enviado sem a sua confirmação.",
       fr_t:"Reservar mesa", fr_send:"Enviar pedido por WhatsApp", f_choose:"Escolha…",
       e_req:"Campo obrigatório.", e_name:"Indique o seu nome.", e_tel:"Indique um telefone válido.", e_past:"Escolha uma data a partir de hoje.",
-      e_closed:"Estamos encerrados nesse dia. Escolha outra data.", e_pax:"Entre 1 e 12 pessoas.", e_dc:"Confirme que leu o dress code.", e_conv:"Indique o número aproximado.",
-      e_hour:"Escolha uma hora.", h_pickdate:"Escolha primeiro a data",
+      e_closed:"Estamos encerrados nesse dia (domingo e segunda). Escolha outra data.", e_pax:"Entre 1 e 12 pessoas.", e_dc:"Confirme que leu o dress code.", e_conv:"Indique o número aproximado.",
+      e_hour:"Escolha uma hora.", h_pickdate:"Escolha a data",
       pax_more:'Para mais de 12 pessoas, faça um <a href="#eventos" data-close>pedido de evento</a>.',
-      sd_alert:"Atenção: {t} ({d}) está esgotado. Escolha outra data ou entre na lista de espera.", sd_alert_btn:"Lista de espera por WhatsApp",
-      sd_open_alert:"Nesta data há {t} com menu fechado. Indique nas observações se pretende o menu especial.",
-      ev_sp_title:"Espaços",
-      dc_quote:"“Para uma experiência ainda mais especial, solicitamos um traje casual chic.”", dc_not:"Não é permitido",
+      sd_alert:"O {t} está esgotado. Escolha outra data ou entre na lista de espera.", sd_alert_btn:"Lista de espera por WhatsApp",
+      sd_open_alert:"Nesta data há {t}. Indique nas observações se pretende o menu especial.",
+      dc_q:"“Para uma experiência ainda mais especial, solicitamos um traje casual chic.”", dc_not:"Não é permitido",
       dc1:"Fato de treino", dc2:"Bonés", dc3:"Chapéus", dc4:"Gorros", dc5:"Chinelos", dc6:"Calções",
       dc_thanks:"Agradecemos a preferência e compreensão. Juntos, tornamos a sua visita ainda mais especial.",
       gal_eye:"Galeria", gal_title:"Momentos no jardim",
-      ct_eye:"Contactos", ct_title:"Visite-nos", ct_addr:"Morada", ct_hours:"Horário", ct_res:"Reservas", ct_res_t:"Apenas por WhatsApp",
-      ct_call:"Ligar", ct_copy:"Copiar morada", ct_maps:"Abrir no Google Maps", copied:"Morada copiada",
-      open_now:"Aberto agora", closed_now:"Fechado", closes_at:"fecha às {h}", closed:"Encerrado",
+      loc_eye:"Morada e horário", loc_title:"Em Loures, à sua espera", loc_text:"Na Quinta da Piedade, a poucos minutos de Lisboa.", loc_res:"Reservas só por WhatsApp",
+      copy:"Copiar morada", maps:"Google Maps", copied:"Morada copiada",
+      open_now:"Aberto agora", closed_now:"Fechado agora", closes_at:"até às {h}", closed:"Encerrado",
       days:["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"],
-      ft_dev:"Desenvolvido por Franco Brito", ft_demo:"Proposta de demonstração criada por Franco Brito — não é o site oficial.",
-      close:"Fechar", prev:"Anterior", next:"Seguinte",
+      foot_line:"Aqui, cada detalhe foi pensado para que volte.", f_livro:"Livro de Reclamações",
+      f_demo:"Proposta de demonstração criada por Franco Brito — não é o site oficial.", f_dev:"Design e desenvolvimento",
+      b_call:"Ligar", b_book:"Reservar", b_go:"Chegar",
       wa_res:"Olá! Gostaria de reservar mesa no Diversus Garden Lounge. Nome: {nome} | Data: {data} | Hora: {hora} | Pessoas: {pax} | Zona: {zona} | Obs: {obs}. Aceito o dress code casual chic.",
       wa_ev:"Olá! Gostaria de pedir orçamento para um evento no Diversus. Nome: {nome} | Telefone: {tel} | Tipo: {tipo} | Data prevista: {data} | Convidados (aprox.): {conv} | Mensagem: {msg}",
-      wa_sd:"Olá! Gostaria de reservar para o {t} ({d}). Nome: | Pessoas: ",
-      wa_wait:"Olá! Gostaria de entrar na lista de espera para o {t} ({d}). Nome: | Pessoas: ",
-      wa_gen:"Olá! Gostaria de reservar mesa no Diversus Garden Lounge.", none:"—"
+      wa_wait:"Olá! Gostaria de entrar na lista de espera para o {t} ({d}). Nome: {nome} | Pessoas: "
     },
-    en:{
-      skip:"Skip to content", menu:"Menu", reservar:"Book",
-      nav_espaco:"The Place", nav_ementa:"Menu", nav_eventos:"Events", nav_datas:"Special Dates", nav_dress:"Dress Code", nav_contactos:"Contact",
-      hero_title:"The <em>secret</em> garden of Loures", hero_sub:"Restaurant · Bar · Terraces", hero_cta1:"Book a table", hero_cta2:"Events & Weddings", scroll:"Scroll down",
-      esp_eye:"The Place", esp_title:"A garden to linger in",
-      esp_text:"In Quinta da Piedade, Loures, Diversus is a hidden garden for lunch, dinner and long evenings among terraces, trees and soft light. A place to arrive slowly and stay without hurry.",
-      c1_t:"Restaurant", c1_p:"Food for unhurried lunches and dinners, in the garden or indoors.",
-      c2_t:"Bar & Cocktails", c2_p:"Cocktails, wines and drinks for late afternoons and weekend nights.",
-      c3_t:"Terraces & Garden", c3_p:"Several terraces surrounded by greenery — the heart of Diversus.",
-      men_eye:"Menu", men_title:"Dining in the garden", men_note:"Sample — to be replaced with the real menu",
-      sd_eye:"Special Dates", sd_title:"Dinners with limited seats", sd_lead:"Set menus for the most special nights of the year. Seats sell out — book ahead.",
-      sd_book:"Book this dinner", sd_wait:"Waiting list via WhatsApp", sd_sold:"SOLD OUT", sd_soldfull:"Fully booked",
-      ev_eye:"Events & Weddings", ev_title:"Your day, in our garden", ev_lead:"Weddings, christenings, birthdays and corporate events in a large venue with garden and terraces.",
-      ev_sp:"Spaces", ev_sv:"Services", ev_price:"Quote on request. The venue can also be hired on its own.",
+    en:{ nav_carta:"Menu", m1:"Home", m2:"The garden", m3:"At the table", m4:"Menu", m5:"Bar & cocktails", m6:"Special dates", m7:"Events & weddings", m8:"Dress code", m9:"Gallery", m10:"Address & hours",
+      h_week:"Tuesday to Thursday", h_end:"Friday and Saturday",
+      hero_line:"The secret garden of Loures.", hero_meta:"Restaurant · Bar · Terraces",
+      j_eye:"The garden", j_title:"Food, nature and the art of hospitality.", j_lead:"More than a restaurant: a place made for comfort, calm and memorable moments.",
+      j_p:"Surrounded by more than 800 plants, Diversus is a true refuge where calm and good energy are part of the experience — at the table, at the bar or on one of the terraces.",
+      f1:"plants", f2:"since July", f3:"gins", wide:"Stay as long as you like.",
+      mesa_eye:"At the table", mesa_title:"From our kitchen", mesa_sub:"Every dish prepared with care, quality and attention to detail.",
+      d1:"Octopus", d1p:"With turnip greens and potatoes, served in the garden.", d2:"Chef's dish", d2p:"House flavours, carefully plated.", d3:"Steak with egg", d3p:"A Portuguese classic, the Diversus way.", d4:"Desserts", d4p:"To finish slowly, outdoors.",
+      men_eye:"Menu", men_title:"The menu", men_note:"Sample — to be replaced with the real menu",
+      bar_eye:"Bar & cocktails", bar_title:"Many flavours, one rule: enjoy responsibly.", bar_p:"Fresh fruit cocktails, sangria and more than 60 different gins — at the bar or on a terrace, in the sun or by candlelight.", bar_sign:"Have you chosen yours?",
+      sd_eye:"Special dates", sd_title:"Nights with limited seats", sd_sub:"Special dinners sell out fast. Here you always see the status of each date.",
+      sd_book:"Book this dinner", sd_wait:"Waiting list via WhatsApp", sd_sold:"Sold out", sd_soldfull:"Fully booked", sd_tba:"Date to be confirmed",
+      ev_eye:"Events & weddings", ev_title:"Your day, in our garden", ev_sub:"Weddings, christenings, birthdays and corporate events.", ev_price:"Quote on request. The venue can also be hired on its own.",
       fe_t:"Request a quote", fe_send:"Request a quote via WhatsApp",
       f_nome:"Name", f_tel:"Phone", f_tipo:"Event type", f_dataprev:"Planned date", f_conv:"Number of guests (approx.)", f_msg:"Message",
-      f_data:"Date", f_hora:"Time", f_pax:"Number of guests", f_zona:"Area", f_obs:"Notes",
+      f_data:"Date", f_hora:"Time", f_pax:"Guests", f_zona:"Area", f_obs:"Notes",
       f_dc:'I have read the <a href="#dresscode" data-close>dress code</a> (casual chic) and accept it.',
       f_hint:"Opens WhatsApp with the message ready. Nothing is sent without your confirmation.",
       fr_t:"Book a table", fr_send:"Send request via WhatsApp", f_choose:"Choose…",
       e_req:"Required field.", e_name:"Please enter your name.", e_tel:"Please enter a valid phone number.", e_past:"Choose a date from today onwards.",
-      e_closed:"We are closed on that day. Please choose another date.", e_pax:"Between 1 and 12 guests.", e_dc:"Please confirm you have read the dress code.", e_conv:"Please enter an approximate number.",
-      e_hour:"Please choose a time.", h_pickdate:"Choose a date first",
+      e_closed:"We are closed that day (Sunday and Monday). Please choose another date.", e_pax:"Between 1 and 12 guests.", e_dc:"Please confirm you have read the dress code.", e_conv:"Please enter an approximate number.",
+      e_hour:"Please choose a time.", h_pickdate:"Choose a date",
       pax_more:'For more than 12 guests, please send an <a href="#eventos" data-close>event request</a>.',
-      sd_alert:"Please note: {t} ({d}) is sold out. Choose another date or join the waiting list.", sd_alert_btn:"Waiting list via WhatsApp",
-      sd_open_alert:"On this date there is {t} with a set menu. Mention it in the notes if you want the special menu.",
-      ev_sp_title:"Spaces",
-      dc_quote:"“For an even more special experience, we kindly ask for casual chic attire.”", dc_not:"Not allowed",
+      sd_alert:"{t} is sold out. Choose another date or join the waiting list.", sd_alert_btn:"Waiting list via WhatsApp",
+      sd_open_alert:"On this date there is {t}. Mention it in the notes if you want the special menu.",
+      dc_q:"“For an even more special experience, we kindly ask for casual chic attire.”", dc_not:"Not allowed",
       dc1:"Tracksuits", dc2:"Caps", dc3:"Hats", dc4:"Beanies", dc5:"Flip-flops", dc6:"Shorts",
       dc_thanks:"Thank you for your preference and understanding. Together, we make your visit even more special.",
       gal_eye:"Gallery", gal_title:"Moments in the garden",
-      ct_eye:"Contact", ct_title:"Visit us", ct_addr:"Address", ct_hours:"Opening hours", ct_res:"Bookings", ct_res_t:"WhatsApp only",
-      ct_call:"Call", ct_copy:"Copy address", ct_maps:"Open in Google Maps", copied:"Address copied",
-      open_now:"Open now", closed_now:"Closed", closes_at:"closes at {h}", closed:"Closed",
+      loc_eye:"Address & hours", loc_title:"In Loures, waiting for you", loc_text:"In Quinta da Piedade, a few minutes from Lisbon.", loc_res:"Bookings via WhatsApp only",
+      copy:"Copy address", maps:"Google Maps", copied:"Address copied",
+      open_now:"Open now", closed_now:"Closed now", closes_at:"until {h}", closed:"Closed",
       days:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-      ft_dev:"Developed by Franco Brito", ft_demo:"Demo proposal created by Franco Brito — not the official website.",
-      close:"Close", prev:"Previous", next:"Next",
-      /* As mensagens de WhatsApp vão sempre em português para o restaurante */
-      none:"—"
+      foot_line:"Here, every detail is designed to bring you back.", f_livro:"Complaints Book",
+      f_demo:"Demo proposal created by Franco Brito — not the official website.", f_dev:"Design and development",
+      b_call:"Call", b_book:"Book", b_go:"Directions"
     }
   }
 };
@@ -604,124 +633,110 @@ const CONFIG = {
 const $ = (s, c=document) => c.querySelector(s), $$ = (s, c=document) => [...c.querySelectorAll(s)];
 const DEV = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname) || location.search.includes("dev");
 const log = (...a) => { if (DEV) console.info("[Diversus demo]", ...a); };
-let lang = localStorage.getItem("dv_lang") === "en" ? "en" : "pt";
+let lang = (() => { try { return localStorage.getItem("dv_lang") === "en" ? "en" : "pt"; } catch { return "pt"; } })();
 const t = (k, v={}) => { let s = CONFIG.i18n[lang][k] ?? CONFIG.i18n.pt[k] ?? k; for (const x in v) s = s.replaceAll("{"+x+"}", v[x]); return s; };
 const tp = (k, v={}) => { let s = CONFIG.i18n.pt[k]; for (const x in v) s = s.replaceAll("{"+x+"}", v[x]); return s; };
 const L = o => o[lang] ?? o.pt;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const waURL = msg => "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(msg);
-const openWA = (msg, kind) => { const u = waURL(msg); log(kind, { message: msg, url: u }); window.open(u, "_blank", "noopener"); return u; };
-const fmtDate = iso => { const [y,m,d] = iso.split("-"); return `${d}/${m}/${y}`; };
+const openWA = (msg, kind) => { const u = waURL(msg); log(kind, { message: msg, url: u }); window.open(u, "_blank", "noopener"); };
+const fmtDate = iso => iso.split("-").reverse().join("/");
 const toMin = h => { const [a,b] = h.split(":").map(Number); return a*60+b; };
 const toHM = m => String(Math.floor(m/60)%24).padStart(2,"0") + ":" + String(m%60).padStart(2,"0");
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const img = k => `img/${k}.webp`;
 
-/* Hora de Lisboa */
 function lisbonNow(){
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:CONFIG.timezone,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false,weekday:"short"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
-  const wd = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday);
-  return { iso:`${p.year}-${p.month}-${p.day}`, wd, min:(+p.hour%24)*60 + +p.minute };
+  return { iso:`${p.year}-${p.month}-${p.day}`, wd:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday), min:(+p.hour%24)*60 + +p.minute };
 }
-/* Estado aberto/fechado (considera o fecho depois da meia-noite) */
 function openState(now = lisbonNow()){
   const today = CONFIG.hours[now.wd], prev = CONFIG.hours[(now.wd+6)%7];
   if (prev && toMin(prev[1]) > 1440 && now.min < toMin(prev[1]) - 1440) return { open:true, close:prev[1] };
   if (today && now.min >= toMin(today[0]) && now.min < toMin(today[1])) return { open:true, close:today[1] };
   return { open:false };
 }
-window.__dvOpenState = openState; // para testes na consola
+window.__dvOpenState = openState;
 
-/* ---------- i18n ---------- */
 function applyLang(){
   document.documentElement.lang = lang === "pt" ? "pt-PT" : "en";
-  $$("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
-  $$("[data-i18n-html]").forEach(el => el.innerHTML = t(el.dataset.i18nHtml));
-  $$("[data-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
-  $$("[data-close]").forEach(b => b.matches("button") && b.setAttribute("aria-label", t("close")));
-  $("#lbPrev").setAttribute("aria-label", t("prev")); $("#lbNext").setAttribute("aria-label", t("next"));
-  renderImages(); renderMenu(); renderSD(); renderEvents(); renderGallery(); renderContact(); fillSelects(); updateHours();
+  $$("[data-t]").forEach(el => el.textContent = t(el.dataset.t));
+  $$("[data-th]").forEach(el => el.innerHTML = t(el.dataset.th));
+  $$("[data-lang]").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+  renderMenu(); renderSD(); renderEvents(); renderGallery(); fillSelects(); updateHours(); dots();
 }
-$$("[data-lang]").forEach(b => b.addEventListener("click", () => { lang = b.dataset.lang; localStorage.setItem("dv_lang", lang); applyLang(); }));
+$$("[data-lang]").forEach(b => b.addEventListener("click", () => { lang = b.dataset.lang; try { localStorage.setItem("dv_lang", lang); } catch {} applyLang(); }));
 
-/* ---------- imagens ---------- */
-function renderImages(){
-  $$("img[data-img]").forEach(img => { const i = CONFIG.IMAGES[img.dataset.img]; img.src = i.src; img.alt = L(i.alt); });
-}
-
-/* ---------- ementa ---------- */
 let tab = 0;
 function renderMenu(){
-  const tabs = $("#tabs");
-  tabs.innerHTML = CONFIG.MENU.map((c,i) => `<button role="tab" id="tab${i}" aria-controls="menuPanel" aria-selected="${i===tab}" tabindex="${i===tab?0:-1}">${esc(L(c.tab))}</button>`).join("");
-  const c = CONFIG.MENU[tab];
-  $("#menuPanel").setAttribute("aria-labelledby", "tab"+tab);
-  $("#menuPanel").innerHTML = `<ul>${c.items.map(it => `<li><span><span class="n">${esc(L(it.n))}</span>${it.d?`<span class="d">${esc(L(it.d))}</span>`:""}</span><span class="p">${it.price?esc(it.price):"—"}</span></li>`).join("")}</ul>`;
+  $("#tabs").innerHTML = CONFIG.MENU.map((c,i) => `<button role="tab" id="tab${i}" aria-controls="menuPanel" aria-selected="${i===tab}" tabindex="${i===tab?0:-1}">${esc(L(c.tab))}</button>`).join("");
+  $("#menuPanel").setAttribute("aria-labelledby","tab"+tab);
+  $("#menuPanel").innerHTML = CONFIG.MENU[tab].items.map(it => `<li><span class="n">${esc(L(it))}</span><span class="p">${it.price ? esc(it.price) : "—"}</span></li>`).join("");
 }
 $("#tabs").addEventListener("click", e => { const b = e.target.closest("[role=tab]"); if (!b) return; tab = $$("[role=tab]").indexOf(b); renderMenu(); $("#tab"+tab).focus(); });
 $("#tabs").addEventListener("keydown", e => { const n = CONFIG.MENU.length; if (e.key==="ArrowRight"||e.key==="ArrowLeft"){ tab=(tab+(e.key==="ArrowRight"?1:n-1))%n; renderMenu(); $("#tab"+tab).focus(); e.preventDefault(); } });
 
-/* ---------- datas especiais ---------- */
-function renderSD(){
-  $("#sdList").innerHTML = CONFIG.SPECIAL_DATES.map(s => {
-    const sold = s.status === "soldout";
-    return `<article class="frame rv in">
-      ${sold ? `<span class="stamp" aria-label="${t("sd_soldfull")}">${t("sd_sold")}</span>` : ""}
-      <h3>${esc(L(s.title))}</h3><p class="date">${fmtDate(s.date)}</p>
-      <p>${esc(L(s.text))}</p>
-      ${s.menu ? `<ul>${L(s.menu).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
-      ${sold ? `<button class="btn" type="button" disabled>${t("sd_soldfull")}</button>
-               <button class="btn ghost" type="button" style="margin-top:.6rem" data-wait="${s.id}">${t("sd_wait")}</button>`
-             : `<button class="btn" type="button" data-book="${s.id}">${t("sd_book")}</button>`}
-    </article>`;
-  }).join("");
-}
 const sdBy = id => CONFIG.SPECIAL_DATES.find(s => s.id === id);
+function renderSD(){
+  $("#sdList").innerHTML = CONFIG.SPECIAL_DATES.map(s => { const sold = s.status === "soldout";
+    return `<article class="date">${sold ? `<span class="stamp">${t("sd_sold")}</span>` : ""}<div class="in">
+      ${s.poster ? `<img class="poster" src="${s.poster}" alt="${esc(L(s.title))}" loading="lazy" data-zoom>` : ""}
+      <p class="d">${s.date ? fmtDate(s.date) : t("sd_tba")}</p><h3>${esc(L(s.title))}</h3><p>${esc(L(s.text))}</p>
+      ${s.menu ? `<ul>${L(s.menu).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      ${s.price ? `<span class="price">${esc(s.price)}</span>` : ""}
+      ${sold ? `<button class="btn" type="button" disabled>${t("sd_soldfull")}</button><button class="btn ghost" type="button" data-wait="${s.id}">${t("sd_wait")}</button>`
+             : `<button class="btn" type="button" data-book="${s.id}">${t("sd_book")}</button>`}</div></article>`; }).join("");
+}
 $("#sdList").addEventListener("click", e => {
   const w = e.target.closest("[data-wait]"), b = e.target.closest("[data-book]");
-  if (w){ const s = sdBy(w.dataset.wait); openWA(tp("wa_wait",{t:s.title.pt,d:fmtDate(s.date)}), "lista de espera"); }
-  if (b){ const s = sdBy(b.dataset.book); openReserve(s.date); }
+  if (w){ const s = sdBy(w.dataset.wait); openWA(tp("wa_wait",{t:s.title.pt,d:fmtDate(s.date),nome:""}), "lista de espera"); }
+  if (b){ openReserve(sdBy(b.dataset.book).date); }
 });
 
-/* ---------- eventos ---------- */
 function renderEvents(){
   const E = CONFIG.EVENTS;
   $("#evSpaces").innerHTML = L(E.spaces).map(x=>`<li>${esc(x)}</li>`).join("");
   $("#evServices").innerHTML = L(E.services).map(x=>`<span>${esc(x)}</span>`).join("");
-  $("#evGal").innerHTML = CONFIG.IMAGES.events.map((im,i)=>`<button type="button" data-lb="events" data-i="${i}" aria-label="${esc(L(im.alt))}"><img src="${im.src}" alt="${esc(L(im.alt))}" loading="lazy"></button>`).join("");
+  $("#evPh").innerHTML = CONFIG.EVENTS_IMG.map(k=>`<figure><img src="${img(k)}" alt="${esc(L(CONFIG.GALLERY_ALT))}" loading="lazy" data-zoom></figure>`).join("");
+  $("#cocktails").innerHTML = CONFIG.COCKTAILS.map(k=>`<figure><img src="${img(k)}" alt="Cocktail — Diversus" loading="lazy" data-zoom></figure>`).join("");
 }
-
-/* ---------- galeria + lightbox ---------- */
 function renderGallery(){
-  $("#gal").innerHTML = CONFIG.IMAGES.gallery.map((im,i)=>`<button type="button" data-lb="gallery" data-i="${i}" aria-label="${esc(L(im.alt))}"><img src="${im.src}" alt="${esc(L(im.alt))}" loading="lazy"></button>`).join("");
+  $("#grid").innerHTML = CONFIG.GALLERY.map(k=>`<figure><img src="${img(k)}" alt="${esc(L(CONFIG.GALLERY_ALT))}" loading="lazy" data-zoom></figure>`).join("");
 }
-const lb = $("#lb"); let lbSet = [], lbI = 0;
-function showLB(){ const im = lbSet[lbI]; $("#lbImg").src = im.src; $("#lbImg").alt = L(im.alt); $("#lbCap").textContent = L(im.alt) + `  ·  ${lbI+1}/${lbSet.length}`; }
-document.addEventListener("click", e => {
-  const b = e.target.closest("[data-lb]"); if (!b) return;
-  lbSet = CONFIG.IMAGES[b.dataset.lb]; lbI = +b.dataset.i; showLB(); lb.showModal();
-});
-$("#lbPrev").onclick = () => { lbI = (lbI + lbSet.length - 1) % lbSet.length; showLB(); };
-$("#lbNext").onclick = () => { lbI = (lbI + 1) % lbSet.length; showLB(); };
-lb.addEventListener("keydown", e => { if (e.key==="ArrowLeft") $("#lbPrev").click(); if (e.key==="ArrowRight") $("#lbNext").click(); });
-lb.addEventListener("click", e => { if (e.target === lb || e.target.classList.contains("lb")) lb.close(); });
 
-/* ---------- contactos / horário ---------- */
-function renderContact(){
-  $("#addr").textContent = CONFIG.address; $("#fAddr").textContent = CONFIG.address;
-  $("#waBtn").href = waURL(tp("wa_gen"));
-  $("#telBtn").href = "tel:+" + CONFIG.whatsapp; $("#telBtn").textContent = t("ct_call") + " · " + CONFIG.phoneDisplay;
-  $("#mapsBtn").href = CONFIG.mapsLink;
-  if (!$("#mapFrame").src) $("#mapFrame").src = CONFIG.mapsEmbed;
-  $$("#igL,.js-ig").forEach(a => a.href = CONFIG.instagram); $$("#fbL,.js-fb").forEach(a => a.href = CONFIG.facebook);
+const box = $("#box"), track = $("#track"); let last;
+document.addEventListener("click", e => {
+  const im = e.target.closest("[data-zoom]"); if (!im) return;
+  const scope = im.closest("#grid,#cocktails,#evPh,#sdList") || im.parentElement;
+  const set = $$("[data-zoom]", scope), i = set.indexOf(im);
+  track.innerHTML = set.map(x => `<div class="slide"><img src="${x.src}" alt="${esc(x.alt)}"></div>`).join("");
+  last = document.activeElement; box.hidden = false; document.body.classList.add("lock");
+  track.scrollLeft = i * track.clientWidth; $(".x", box).focus();
+});
+const closeBox = () => { box.hidden = true; document.body.classList.remove("lock"); last?.focus?.(); };
+$(".x", box).onclick = closeBox;
+$(".p", box).onclick = () => track.scrollBy({left:-track.clientWidth, behavior:"smooth"});
+$(".n", box).onclick = () => track.scrollBy({left:track.clientWidth, behavior:"smooth"});
+document.addEventListener("keydown", e => { if (box.hidden) return;
+  if (e.key==="Escape") closeBox(); if (e.key==="ArrowLeft") $(".p",box).click(); if (e.key==="ArrowRight") $(".n",box).click(); });
+
+function dots(){
+  $$("[data-dots]").forEach(el => {
+    let d = el.nextElementSibling?.classList.contains("dots") ? el.nextElementSibling : null;
+    if (!d){ d = document.createElement("div"); d.className = "dots"; d.setAttribute("aria-hidden","true"); el.after(d); el.addEventListener("scroll", () => mark(el, d), {passive:true}); }
+    d.innerHTML = [...el.children].map((_,i)=>`<i class="${i?"":"on"}"></i>`).join("");
+  });
 }
+function mark(el, d){ const i = Math.round(el.scrollLeft / (el.firstElementChild.offsetWidth + 12)); [...d.children].forEach((x,j)=>x.classList.toggle("on", j===i)); }
+
 function updateHours(){
-  const now = lisbonNow(), order = [2,3,4,5,6,0,1];
-  $("#hours").innerHTML = order.map(d => { const h = CONFIG.hours[d];
-    return `<li class="${d===now.wd?"today":""}"><span>${t("days")[d]}</span><span>${h ? h[0]+" – "+toHM(toMin(h[1])) : t("closed")}</span></li>`; }).join("");
-  const s = openState(now), el = $("#status");
-  el.className = "status " + (s.open ? "on" : "off");
-  el.textContent = s.open ? `${t("open_now")} · ${t("closes_at",{h:toHM(toMin(s.close))})}` : t("closed_now");
+  const now = lisbonNow();
+  $("#horario").innerHTML = [2,3,4,5,6,0,1].map(d => { const h = CONFIG.hours[d];
+    return `<tr class="${d===now.wd?"hoje":""}"><td>${t("days")[d]}</td><td>${h ? h[0]+" — "+toHM(toMin(h[1])) : t("closed")}</td></tr>`; }).join("");
+  const s = openState(now);
+  $("#estado").textContent = s.open ? `${t("open_now")} · ${t("closes_at",{h:toHM(toMin(s.close))})}` : t("closed_now");
 }
 setInterval(updateHours, 60000);
+$("#mapsBtn").href = CONFIG.mapsLink; $("#goBtn").href = CONFIG.mapsLink;
 $("#copyBtn").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText(CONFIG.address); }
   catch { const ta = document.createElement("textarea"); ta.value = CONFIG.address; document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
@@ -729,7 +744,6 @@ $("#copyBtn").addEventListener("click", async () => {
 });
 function toast(msg){ const el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(()=>el.classList.remove("show"), 2200); }
 
-/* ---------- selects ---------- */
 function fillSelects(){
   const z = $("#r_zona"), zi = z.selectedIndex; z.innerHTML = L(CONFIG.zones).map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join(""); z.selectedIndex = zi < 0 ? 2 : zi;
   const ty = $("#e_tipo"), ti = ty.selectedIndex; ty.innerHTML = `<option value="">${t("f_choose")}</option>` + L(CONFIG.EVENTS.types).map((x,i)=>`<option value="${i}">${esc(x)}</option>`).join(""); if (ti > 0) ty.selectedIndex = ti;
@@ -740,28 +754,20 @@ function fillHours(){
   if (!v){ sel.innerHTML = `<option value="">${t("h_pickdate")}</option>`; return; }
   const h = CONFIG.hours[new Date(v+"T12:00").getDay()];
   if (!h){ sel.innerHTML = `<option value="">${t("closed")}</option>`; return; }
-  let opts = `<option value="">${t("f_choose")}</option>`;
-  const nowL = lisbonNow();
+  const nowL = lisbonNow(); let o = `<option value="">${t("f_choose")}</option>`;
   for (let m = toMin(h[0]); m <= toMin(h[1]) - CONFIG.lastSlotBeforeClose; m += CONFIG.slotMinutes){
     if (v === nowL.iso && m <= nowL.min) continue;
-    opts += `<option${toHM(m)===prev?" selected":""}>${toHM(m)}</option>`;
+    o += `<option${toHM(m)===prev?" selected":""}>${toHM(m)}</option>`;
   }
-  sel.innerHTML = opts;
+  sel.innerHTML = o;
 }
-
-/* ---------- validação ---------- */
 function setErr(input, msg){ const e = input.closest(".fld")?.querySelector(".err"); input.setAttribute("aria-invalid", !!msg); if (e) e.textContent = msg || ""; return !msg; }
 
-/* ---------- reserva ---------- */
 const modal = $("#resModal"), fR = $("#fRes");
-$("#r_data").min = lisbonNow().iso; $("#e_data").min = lisbonNow().iso;
-function openReserve(date){
-  if (date){ $("#r_data").value = date; onDate(); }
-  modal.showModal(); $("#r_nome").focus();
-  $("#nav").classList.remove("open"); $("#burger").setAttribute("aria-expanded","false");
-}
-$$(".js-reserve").forEach(b => b.addEventListener("click", e => { e.preventDefault(); openReserve(); }));
-document.addEventListener("click", e => { const c = e.target.closest("[data-close]"); if (c){ c.closest("dialog")?.close(); } });
+$("#r_data").min = $("#e_data").min = lisbonNow().iso;
+function openReserve(date){ closeMenu(); if (date){ $("#r_data").value = date; onDate(); } modal.showModal(); $("#r_nome").focus(); }
+$$(".js-reserve").forEach(b => b.addEventListener("click", () => openReserve()));
+document.addEventListener("click", e => { if (e.target.closest("[data-close]")) e.target.closest("dialog")?.close(); });
 modal.addEventListener("click", e => { if (e.target === modal) modal.close(); });
 
 function dateCheck(){
@@ -771,7 +777,7 @@ function dateCheck(){
   if (!CONFIG.hours[new Date(v+"T12:00").getDay()]) return t("e_closed");
   const s = CONFIG.SPECIAL_DATES.find(x => x.date === v);
   if (s && s.status === "soldout"){
-    al.innerHTML = esc(t("sd_alert",{t:L(s.title),d:fmtDate(s.date)})) + `<br><button type="button" class="btn ghost" style="margin-top:.7rem;min-height:40px" data-wait-res="${s.id}">${t("sd_alert_btn")}</button>`;
+    al.innerHTML = esc(t("sd_alert",{t:L(s.title)})) + `<br><button type="button" class="btn ghost" style="margin-top:10px;min-height:42px" data-wait-res="${s.id}">${t("sd_alert_btn")}</button>`;
     al.hidden = false; return "soldout";
   }
   if (s){ al.textContent = t("sd_open_alert",{t:L(s.title)}); al.hidden = false; }
@@ -780,27 +786,22 @@ function dateCheck(){
 function onDate(){ const r = dateCheck(); setErr($("#r_data"), r === "soldout" ? "" : r); fillHours(); }
 $("#r_data").addEventListener("change", onDate);
 $("#sdAlert").addEventListener("click", e => { const b = e.target.closest("[data-wait-res]"); if (!b) return; const s = sdBy(b.dataset.waitRes);
-  openWA(tp("wa_wait",{t:s.title.pt,d:fmtDate(s.date)}) .replace("Nome: ","Nome: "+$("#r_nome").value.trim()), "lista de espera (reserva)"); });
-$("#r_pax").addEventListener("input", () => { const n = +$("#r_pax").value, a = $("#paxAlert");
-  if (n > CONFIG.maxPax){ a.innerHTML = t("pax_more"); a.hidden = false; } else a.hidden = true; });
+  openWA(tp("wa_wait",{t:s.title.pt,d:fmtDate(s.date),nome:$("#r_nome").value.trim()}) + $("#r_pax").value, "lista de espera (reserva)"); });
+$("#r_pax").addEventListener("input", () => { const a = $("#paxAlert"); if (+$("#r_pax").value > CONFIG.maxPax){ a.innerHTML = t("pax_more"); a.hidden = false; } else a.hidden = true; });
 
 fR.addEventListener("submit", e => {
   e.preventDefault();
   const nome = $("#r_nome"), hora = $("#r_hora"), pax = $("#r_pax"), dc = $("#r_dc");
   let ok = setErr(nome, nome.value.trim().length < 2 ? t("e_name") : "");
-  const dr = dateCheck(); ok = setErr($("#r_data"), dr === "soldout" ? " " : dr) && ok;
-  if (dr === "soldout") $("#r_data").closest(".fld").querySelector(".err").textContent = "";
+  const dr = dateCheck(); if (dr === "soldout"){ $("#r_data").setAttribute("aria-invalid","true"); ok = false; } else ok = setErr($("#r_data"), dr) && ok;
   ok = setErr(hora, !hora.value ? t("e_hour") : "") && ok;
-  const n = +pax.value; ok = setErr(pax, !(n >= 1 && n <= CONFIG.maxPax && Number.isInteger(n)) ? t("e_pax") : "") && ok;
+  const n = +pax.value; ok = setErr(pax, !(Number.isInteger(n) && n >= 1 && n <= CONFIG.maxPax) ? t("e_pax") : "") && ok;
   if (n > CONFIG.maxPax){ $("#paxAlert").innerHTML = t("pax_more"); $("#paxAlert").hidden = false; }
   $("#dcErr").textContent = dc.checked ? "" : t("e_dc"); dc.setAttribute("aria-invalid", !dc.checked); ok = dc.checked && ok;
   if (!ok){ fR.querySelector("[aria-invalid=true]")?.focus(); return; }
-  const msg = tp("wa_res", { nome:nome.value.trim(), data:fmtDate($("#r_data").value), hora:hora.value, pax:n,
-    zona:CONFIG.zones.pt[+$("#r_zona").value], obs:$("#r_obs").value.trim() || "—" });
-  openWA(msg, "reserva de mesa");
+  openWA(tp("wa_res",{ nome:nome.value.trim(), data:fmtDate($("#r_data").value), hora:hora.value, pax:n, zona:CONFIG.zones.pt[+$("#r_zona").value], obs:$("#r_obs").value.trim() || "—" }), "reserva de mesa");
 });
 
-/* ---------- orçamento de evento ---------- */
 $("#fEvent").addEventListener("submit", e => {
   e.preventDefault();
   const f = e.target, nome = $("#e_nome"), tel = $("#e_tel"), tipo = $("#e_tipo"), conv = $("#e_conv"), data = $("#e_data");
@@ -810,19 +811,19 @@ $("#fEvent").addEventListener("submit", e => {
   ok = setErr(data, data.value && data.value < lisbonNow().iso ? t("e_past") : "") && ok;
   ok = setErr(conv, !(+conv.value >= 1) ? t("e_conv") : "") && ok;
   if (!ok){ f.querySelector("[aria-invalid=true]")?.focus(); return; }
-  const msg = tp("wa_ev", { nome:nome.value.trim(), tel:tel.value.trim(), tipo:CONFIG.EVENTS.types.pt[+tipo.value],
-    data:data.value ? fmtDate(data.value) : "a definir", conv:conv.value, msg:$("#e_msg").value.trim() || "—" });
-  openWA(msg, "pedido de orçamento");
+  openWA(tp("wa_ev",{ nome:nome.value.trim(), tel:tel.value.trim(), tipo:CONFIG.EVENTS.types.pt[+tipo.value], data:data.value ? fmtDate(data.value) : "a definir", conv:conv.value, msg:$("#e_msg").value.trim() || "—" }), "pedido de orçamento");
 });
-$$("form input, form select, form textarea").forEach(i => i.addEventListener("input", () => { if (i.getAttribute("aria-invalid")==="true") setErr(i,""); }));
+$$("input,select,textarea").forEach(i => i.addEventListener("input", () => { if (i.getAttribute("aria-invalid")==="true") setErr(i,""); }));
 
-/* ---------- header, menu móvel, reveal ---------- */
-const hdr = $("#hdr"), onScroll = () => hdr.classList.toggle("solid", scrollY > 40);
+const top = $("#top"), menu = $("#menu"), burger = $("#burger");
+const onScroll = () => top.classList.toggle("solid", scrollY > 40);
 addEventListener("scroll", onScroll, {passive:true}); onScroll();
-const burger = $("#burger"), nav = $("#nav");
-burger.addEventListener("click", () => { const o = nav.classList.toggle("open"); burger.setAttribute("aria-expanded", o); hdr.classList.add("solid"); });
-nav.addEventListener("click", e => { if (e.target.closest("a")){ nav.classList.remove("open"); burger.setAttribute("aria-expanded","false"); } });
-document.addEventListener("keydown", e => { if (e.key==="Escape" && nav.classList.contains("open")){ nav.classList.remove("open"); burger.setAttribute("aria-expanded","false"); burger.focus(); } });
+function closeMenu(){ menu.classList.remove("on"); menu.setAttribute("aria-hidden","true"); menu.inert = true; burger.setAttribute("aria-expanded","false"); document.body.classList.remove("lock"); }
+burger.addEventListener("click", () => {
+  if (menu.classList.contains("on")) return closeMenu();
+  menu.classList.add("on"); menu.setAttribute("aria-hidden","false"); menu.inert = false; burger.setAttribute("aria-expanded","true"); document.body.classList.add("lock"); });
+menu.addEventListener("click", e => { if (e.target.closest("a")) closeMenu(); });
+document.addEventListener("keydown", e => { if (e.key==="Escape" && menu.classList.contains("on")){ closeMenu(); burger.focus(); } });
 const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target); } }), {threshold:.12}) : null;
 $$(".rv").forEach(el => io ? io.observe(el) : el.classList.add("in"));
 
