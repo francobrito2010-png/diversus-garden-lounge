@@ -7,7 +7,7 @@
 <meta name="description" content="Diversus Garden Lounge: restaurante, bar e esplanadas num jardim com mais de 800 plantas em Loures. Reservas por WhatsApp. Eventos e casamentos.">
 <meta name="robots" content="noindex, nofollow, noai, noimageai">
 <meta name="author" content="Franco Brito">
-<meta name="theme-color" content="#0E1A14">
+<meta name="theme-color" content="#FBFAF6">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:title" content="Diversus Garden Lounge · O jardim secreto de Loures">
@@ -21,7 +21,7 @@
 @font-face{font-family:Corm;font-style:italic;font-weight:300;font-display:swap;src:url(fonts/cormorant-300i.woff2) format("woff2")}
 @font-face{font-family:Jost;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/jost-300.woff2) format("woff2")}
 @font-face{font-family:Jost;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-400.woff2) format("woff2")}
-:root{--ink:#0E1A14;--deep:#16281F;--deep2:#0a130e;--gold:#C8A15A;--line:rgba(200,161,90,.3);--ivory:#F4EEDF;--mut:#B9B3A0;
+:root{--ink:#FBFAF6;--deep:#E4ECDF;--deep2:#D5E2CF;--gold:#9A7838;--line:rgba(154,120,56,.32);--ivory:#16281F;--mut:#5C6A5F;--forest:#16281F;--sage:#E4ECDF;
   --serif:Corm,"Cormorant Garamond",Garamond,serif;--sans:Jost,system-ui,sans-serif;--bar:58px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
@@ -313,6 +313,43 @@ dialog.res form{position:relative}
 #casamentos .feat{margin-top:6px}
 .address .tel,address .tel{color:var(--gold)}
 @media (max-width:899px){.snap.types{grid-auto-columns:82%}.steps{grid-template-columns:1fr 1fr}.paper::before{inset:8px}}
+
+/* v4 pastel: branco + verde pastel, verde-floresta como acento */
+.hero,.foot,.veil{--ink:#0E1A14;--ivory:#F4EEDF;--mut:#d6d1c1;--gold:#C8A15A;--line:rgba(200,161,90,.35);color:var(--ivory)}
+.foot{background:var(--forest)}
+.top.solid{background:rgba(251,250,246,.93);border-color:var(--line)}
+.top:not(.solid) .logo small{color:#F4EEDF}
+.top:not(.solid) .logo b,.top:not(.solid) .carta-link{color:#E2C48A;border-color:rgba(226,196,138,.5)}
+.top:not(.solid) .burger i{background:#E2C48A}
+.menu .logo{color:var(--gold)}
+.bar{background:rgba(251,250,246,.96)}
+.bar a,.bar button{color:var(--forest)}
+.bar .main{background:var(--forest);color:#F4EEDF}
+.seal{background:rgba(251,250,246,.9)}
+.btn{background:var(--forest);border-color:var(--forest);color:#F4EEDF}
+.btn:hover{background:transparent;color:var(--forest)}
+.btn.ghost{background:transparent;color:var(--forest);border-color:var(--forest)}
+.btn.ghost:hover{background:var(--forest);color:#F4EEDF}
+.hero .btn{background:#C8A15A;border-color:#C8A15A;color:#0E1A14}.hero .btn.ghost{background:transparent;color:#F4EEDF;border-color:#F4EEDF}
+.paper{background:var(--sage)}
+.paper::before{border-color:rgba(22,40,31,.18);outline-color:rgba(22,40,31,.1)}
+.type{background:#fff}
+.carta{background:var(--sage)}
+#mesa,#galeria{background:var(--ink)}
+.date .in{background:linear-gradient(#fff,var(--sage))}
+form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
+.fld input,.fld select,.fld textarea{color-scheme:light;background:var(--sage)}
+.fld select option{background:#fff}
+.stamp{background:#fff;color:#a3412f;border-color:#a3412f}
+.err{color:#a3412f}
+.map iframe{filter:saturate(.6) sepia(.15)}
+.cocktails figure,.grid figure{background:var(--sage)}
+.wide::after{background:linear-gradient(var(--ink),transparent 22%,transparent 60%,rgba(14,26,20,.55))}
+.wide figcaption{color:#F4EEDF}
+.chips span{background:#fff}
+.toast{background:var(--forest);color:#F4EEDF}
+#orcamento,#dresscode{background:var(--sage);box-shadow:0 0 0 100vmax var(--sage);clip-path:inset(0 -100vmax)}
+#orcamento form.f{background:#fff}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.veil{display:none}.rv{opacity:1;transform:none;transition:none}.door img{animation:none}}
 </style>
 </head>
