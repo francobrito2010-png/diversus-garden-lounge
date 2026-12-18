@@ -14,15 +14,16 @@
 <meta property="og:description" content="Restaurante · Bar · Esplanadas. Reservas por WhatsApp.">
 <meta property="og:image" content="https://francobrito2010-png.github.io/diversus-garden-lounge/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/cormorant-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Diversus Garden Lounge","telephone":"+351935321737","address":{"@type":"PostalAddress","streetAddress":"Rua Comandante Sacadura Cabral 34, Quinta da Piedade","postalCode":"2660-071","addressLocality":"Loures","addressCountry":"PT"},"sameAs":["https://www.instagram.com/diversusgardenlounge/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"01:00"}]}</script>
 <style>
 @font-face{font-family:Corm;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/cormorant-300.woff2) format("woff2")}
 @font-face{font-family:Corm;font-style:italic;font-weight:300;font-display:swap;src:url(fonts/cormorant-300i.woff2) format("woff2")}
 @font-face{font-family:Jost;font-style:normal;font-weight:300;font-display:swap;src:url(fonts/jost-300.woff2) format("woff2")}
 @font-face{font-family:Jost;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-400.woff2) format("woff2")}
-:root{--ink:#FBFAF6;--deep:#E4ECDF;--deep2:#D5E2CF;--gold:#9A7838;--line:rgba(154,120,56,.32);--ivory:#16281F;--mut:#5C6A5F;--forest:#16281F;--sage:#E4ECDF;
-  --serif:Corm,"Cormorant Garamond",Garamond,serif;--sans:Jost,system-ui,sans-serif;--bar:58px}
+:root{--ink:#FBFAF6;--deep:#E4ECDF;--deep2:#D5E2CF;--gold:#86662B;--line:rgba(154,120,56,.32);--ivory:#16281F;--mut:#38443B;--forest:#16281F;--sage:#E4ECDF;
+  --serif:"Cormorant Garamond",Corm,Garamond,serif;--sans:"Jost",Jost,system-ui,sans-serif;--bar:58px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
 body{background:var(--ink);color:var(--ivory);font:300 16px/1.75 var(--sans);overflow-x:clip;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
@@ -350,6 +351,15 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
 .toast{background:var(--forest);color:#F4EEDF}
 #orcamento,#dresscode{background:var(--sage);box-shadow:0 0 0 100vmax var(--sage);clip-path:inset(0 -100vmax)}
 #orcamento form.f{background:#fff}
+
+/* v5 tipografia mais firme */
+.feat{text-align:left;width:100%}.chips{justify-content:center}
+.cta-c{text-align:center;margin-top:clamp(34px,5vw,56px)}
+body{font-weight:400;font-size:16.5px}
+h1,h2,h3,.lead,.sign,.quote,.list .n,.facts strong,.wm b,.logo b,.menu li a,.foot .line,.wide figcaption,.price,.info>p,.steps b{font-weight:500!important}
+.eyebrow,.btn,.bar a,.bar button,.carta-link,.hint,.meta,.tabs button,.fld label,.type a,.feat,.chips span{font-weight:500!important}
+.paper .head p.sub,.paper p{color:#2f3a32}
+.split .txt p:not(.eyebrow):not(.sign):not(.lead){color:var(--mut)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.veil{display:none}.rv{opacity:1;transform:none;transition:none}.door img{animation:none}}
 </style>
 </head>
@@ -359,7 +369,7 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
 <header class="top" id="top">
   <div class="brand">
     <a class="logo" href="#inicio" aria-label="Diversus Garden Lounge"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></a>
-    <a class="carta-link" href="#ementa" data-t="nav_carta">Ementa</a>
+    <a class="carta-link" href="#chegar" data-t="nav_carta">Contactos</a>
   </div>
   <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
@@ -373,10 +383,9 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
     <li><a href="#datas"><small>05</small><span data-t="m5">Agenda</span></a></li>
     <li><a href="#orcamento"><small>06</small><span data-t="m6">Orçamento</span></a></li>
     <li><a href="#mesa"><small>07</small><span data-t="m7">Restaurante & bar</span></a></li>
-    <li><a href="#ementa"><small>08</small><span data-t="m8">Ementa</span></a></li>
-    <li><a href="#dresscode"><small>09</small><span data-t="m9">Dress code</span></a></li>
-    <li><a href="#galeria"><small>10</small><span data-t="m10">Galeria</span></a></li>
-    <li><a href="#chegar"><small>11</small><span data-t="m11">Morada e horário</span></a></li>
+    <li><a href="#dresscode"><small>08</small><span data-t="m9">Dress code</span></a></li>
+    <li><a href="#galeria"><small>09</small><span data-t="m10">Galeria</span></a></li>
+    <li><a href="#chegar"><small>10</small><span data-t="m11">Morada e horário</span></a></li>
   </ol>
   <div class="menu-info">
     <p>Rua Comandante Sacadura Cabral 34<br>2660-071 Loures</p>
@@ -409,7 +418,6 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
     <p class="eyebrow"><b>03</b><span data-t="j_eye">O jardim</span></p>
     <h2 data-t="j_title">Gastronomia, natureza e a arte de bem receber.</h2>
     <p class="lead" data-t="j_lead">Mais do que um restaurante: um espaço pensado para conforto, tranquilidade e momentos memoráveis.</p>
-    <p data-t="j_p">Rodeado por mais de 800 plantas, o Diversus é um verdadeiro refúgio onde a calma e a boa energia fazem parte da experiência.</p>
     <div class="facts"><div><strong>800+</strong><span data-t="f1">plantas</span></div><div><strong>2025</strong><span data-t="f2">desde julho</span></div><div><strong>60</strong><span data-t="f3">gins</span></div></div>
     <p class="sign">Diversus.</p>
   </div>
@@ -436,6 +444,7 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
     <li><b>III</b><h3 data-t="st3">Proposta</h3><p data-t="st3p">Menu, decoração, luz e som à sua medida, num orçamento claro.</p></li>
     <li><b>IV</b><h3 data-t="st4">O seu dia</h3><p data-t="st4p">Nós tratamos de tudo. A si, resta celebrar.</p></li>
   </ol>
+  <p class="cta-c"><a class="btn" href="#orcamento" data-t="cta_quote">Pedir orçamento</a></p>
 </div></section>
 
 <section class="sec" id="datas">
@@ -469,7 +478,7 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
 </section>
 
 <section class="sec" id="mesa">
-  <header class="head rv"><p class="eyebrow"><b>07</b><span data-t="mesa_eye">À mesa</span></p><h2 data-t="mesa_title">Da nossa cozinha</h2><p class="sub" data-t="mesa_sub">Cada prato preparado com dedicação, qualidade e atenção ao detalhe.</p></header>
+  <header class="head rv"><p class="eyebrow"><b>07</b><span data-t="mesa_eye">À mesa</span></p><h2 data-t="mesa_title">Da nossa cozinha</h2></header>
   <!-- CONFIRMAR: nomes dos pratos com o cliente (fotos do Instagram) -->
   <div class="dishes snap" data-dots>
     <article class="rv"><div class="ph"><img src="img/polvo.webp" alt="Polvo com grelos e batata" loading="lazy"></div><h3 data-t="d1">Polvo</h3><p data-t="d1p">Com grelos e batata, servido no jardim.</p></article>
@@ -477,42 +486,29 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
     <article class="rv"><div class="ph"><img src="img/bife.webp" alt="Bife com ovo e molho" loading="lazy"></div><h3 data-t="d3">Bife com ovo</h3><p data-t="d3p">Um clássico português, à maneira do Diversus.</p></article>
     <article class="rv"><div class="ph"><img src="img/sobremesa.webp" alt="Sobremesa com morangos e chocolate" loading="lazy"></div><h3 data-t="d4">Sobremesas</h3><p data-t="d4p">Para terminar devagar, ao ar livre.</p></article>
   </div>
-  <div class="cocktails snap" data-dots id="cocktails"></div>
   <p class="hint" data-t="bar_line">Cocktails de fruta fresca, sangria e mais de 60 gins.</p>
 </section>
 
-<section class="sec carta" id="ementa">
-  <header class="head rv"><p class="eyebrow"><b>08</b><span data-t="men_eye">Ementa</span></p><h2><em data-t="men_title">A carta</em></h2></header>
-  <!-- CONFIRMAR: substituir pela carta real -->
-  <div class="tabs" role="tablist" id="tabs" aria-label="Ementa"></div>
-  <ul class="list rv" id="menuPanel" role="tabpanel" tabindex="0"></ul>
-  <p class="hint" data-t="men_note">Exemplo — a substituir pela carta real</p>
-</section>
 
 <section class="sec" id="dresscode">
   <div class="dress">
     <div class="frame rv"><img src="img/dresscode.webp" alt="Cartaz do dress code casual chic do Diversus" loading="lazy" data-zoom></div>
     <div class="txt rv">
-      <p class="eyebrow" style="justify-content:flex-start"><b>09</b><span>Dress code</span></p>
+      <p class="eyebrow" style="justify-content:flex-start"><b>08</b><span>Dress code</span></p>
       <h2>Casual <em>chic</em></h2>
       <p class="quote" data-t="dc_q">“Para uma experiência ainda mais especial, solicitamos um traje casual chic.”</p>
-      <p class="eyebrow" style="justify-content:flex-start" data-t="dc_not">Não é permitido</p>
-      <ul class="no">
-        <li data-t="dc1">Fato de treino</li><li data-t="dc2">Bonés</li><li data-t="dc3">Chapéus</li>
-        <li data-t="dc4">Gorros</li><li data-t="dc5">Chinelos</li><li data-t="dc6">Calções</li>
-      </ul>
       <p class="thanks" data-t="dc_thanks">Agradecemos a preferência e compreensão.</p>
     </div>
   </div>
 </section>
 
 <section class="sec" id="galeria">
-  <header class="head rv"><p class="eyebrow"><b>10</b><span data-t="gal_eye">Galeria</span></p><h2 data-t="gal_title">Momentos no jardim</h2></header>
+  <header class="head rv"><p class="eyebrow"><b>09</b><span data-t="gal_eye">Galeria</span></p><h2 data-t="gal_title">Momentos no jardim</h2></header>
   <div class="grid snap" id="grid" data-dots></div>
 </section>
 
 <section class="sec" id="chegar">
-  <header class="head rv"><p class="eyebrow"><b>11</b><span data-t="loc_eye">Morada e horário</span></p><h2 data-t="loc_title">Em Loures, à sua espera</h2></header>
+  <header class="head rv"><p class="eyebrow"><b>10</b><span data-t="loc_eye">Morada e horário</span></p><h2 data-t="loc_title">Em Loures, à sua espera</h2></header>
   <div class="loc">
     <div class="map rv"><iframe title="Mapa: Diversus Garden Lounge, Loures" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Comandante+Sacadura+Cabral+34+Loures&amp;output=embed"></iframe></div>
     <div class="info rv">
@@ -635,7 +631,7 @@ const CONFIG = {
   zones:{pt:["Jardim","Interior","Indiferente"], en:["Garden","Indoors","No preference"]},
 
   i18n: {
-    pt:{ nav_carta:"Ementa", m1:"Início", m2:"O jardim", m3:"À mesa", m4:"Ementa", m5:"Bar & cocktails", m6:"Datas especiais", m7:"Eventos & casamentos", m8:"Dress code", m9:"Galeria", m10:"Morada e horário",
+    pt:{ nav_carta:"Contactos", m1:"Início", m2:"O jardim", m3:"À mesa", m4:"Ementa", m5:"Bar & cocktails", m6:"Datas especiais", m7:"Eventos & casamentos", m8:"Dress code", m9:"Galeria", m10:"Morada e horário",
       h_week:"Terça a quinta", h_end:"Sexta e sábado",
       hero_line:"O jardim secreto de Loures.", hero_meta:"Restaurante · Bar · Esplanadas",
       j_eye:"O jardim", j_title:"Gastronomia, natureza e a arte de bem receber.", j_lead:"Mais do que um restaurante: um espaço pensado para conforto, tranquilidade e momentos memoráveis.",
@@ -676,7 +672,7 @@ const CONFIG = {
       wa_wait:"Olá! Gostaria de entrar na lista de espera para o {t} ({d}). Nome: {nome} | Pessoas: ",
       m1:"Início", m2:"Celebrar", m3:"O jardim", m4:"Casamentos", m5:"Agenda", m6:"Orçamento", m7:"Restaurante & bar", m8:"Ementa", m9:"Dress code", m10:"Galeria", m11:"Morada e horário", hero_line:"Casamentos e eventos no jardim secreto de Loures.", hero_meta:"Eventos · Restaurante · Bar · Esplanadas", cta_quote:"Pedir orçamento", cta_table:"Reservar mesa", ce_eye:"Celebrar no Diversus", ce_title:"Cada ocasião merece um cenário à altura", ce_sub:"Um jardim com mais de 800 plantas, salão, esplanadas e uma equipa dedicada a cada detalhe.", ce_more:"Pedir orçamento", ce_agenda:"Ver agenda", ca_eye:"Casamentos", ca_title:"O sim mais bonito, entre árvores e luz.", ca_lead:"Da cerimónia ao último brinde: jardim, tenda exterior e salão com pista de dança, num só lugar.", st_eye:"Como funciona", st_title:"Do primeiro contacto ao grande dia", st1:"Contacto", st1p:"Conte-nos a data, o tipo de evento e o número de convidados.", st2:"Visita", st2p:"Mostramos o jardim, a tenda e o salão, sem compromisso.", st3:"Proposta", st3p:"Menu, decoração, luz e som à sua medida, num orçamento claro.", st4:"O seu dia", st4p:"Nós tratamos de tudo. A si, resta celebrar.", sd_title:"Agenda de datas especiais", ev_title:"Peça o seu orçamento", b_quote:"Orçamento", f_stock:"Algumas fotografias de eventos são ilustrativas (Unsplash).", bar_line:"Cocktails de fruta fresca, sangria e mais de 60 gins."
     },
-    en:{ nav_carta:"Menu", m1:"Home", m2:"The garden", m3:"At the table", m4:"Menu", m5:"Bar & cocktails", m6:"Special dates", m7:"Events & weddings", m8:"Dress code", m9:"Gallery", m10:"Address & hours",
+    en:{ nav_carta:"Contact", m1:"Home", m2:"The garden", m3:"At the table", m4:"Menu", m5:"Bar & cocktails", m6:"Special dates", m7:"Events & weddings", m8:"Dress code", m9:"Gallery", m10:"Address & hours",
       h_week:"Tuesday to Thursday", h_end:"Friday and Saturday",
       hero_line:"The secret garden of Loures.", hero_meta:"Restaurant · Bar · Terraces",
       j_eye:"The garden", j_title:"Food, nature and the art of hospitality.", j_lead:"More than a restaurant: a place made for comfort, calm and memorable moments.",
@@ -757,13 +753,13 @@ function applyLang(){
 $$("[data-lang]").forEach(b => b.addEventListener("click", () => { lang = b.dataset.lang; try { localStorage.setItem("dv_lang", lang); } catch {} applyLang(); }));
 
 let tab = 0;
-function renderMenu(){
+function renderMenu(){ if (!$("#tabs")) return;
   $("#tabs").innerHTML = CONFIG.MENU.map((c,i) => `<button role="tab" id="tab${i}" aria-controls="menuPanel" aria-selected="${i===tab}" tabindex="${i===tab?0:-1}">${esc(L(c.tab))}</button>`).join("");
   $("#menuPanel").setAttribute("aria-labelledby","tab"+tab);
   $("#menuPanel").innerHTML = CONFIG.MENU[tab].items.map(it => `<li><span class="n">${esc(L(it))}</span><span class="p">${it.price ? esc(it.price) : "—"}</span></li>`).join("");
 }
-$("#tabs").addEventListener("click", e => { const b = e.target.closest("[role=tab]"); if (!b) return; tab = $$("[role=tab]").indexOf(b); renderMenu(); $("#tab"+tab).focus(); });
-$("#tabs").addEventListener("keydown", e => { const n = CONFIG.MENU.length; if (e.key==="ArrowRight"||e.key==="ArrowLeft"){ tab=(tab+(e.key==="ArrowRight"?1:n-1))%n; renderMenu(); $("#tab"+tab).focus(); e.preventDefault(); } });
+$("#tabs")?.addEventListener("click", e => { const b = e.target.closest("[role=tab]"); if (!b) return; tab = $$("[role=tab]").indexOf(b); renderMenu(); $("#tab"+tab).focus(); });
+$("#tabs")?.addEventListener("keydown", e => { const n = CONFIG.MENU.length; if (e.key==="ArrowRight"||e.key==="ArrowLeft"){ tab=(tab+(e.key==="ArrowRight"?1:n-1))%n; renderMenu(); $("#tab"+tab).focus(); e.preventDefault(); } });
 
 const sdBy = id => CONFIG.SPECIAL_DATES.find(s => s.id === id);
 function renderSD(){
@@ -771,7 +767,7 @@ function renderSD(){
     return `<article class="date">${sold ? `<span class="stamp">${t("sd_sold")}</span>` : ""}<div class="in">
       ${s.poster ? `<img class="poster" src="${s.poster}" alt="${esc(L(s.title))}" loading="lazy" data-zoom>` : ""}
       <p class="d">${s.date ? fmtDate(s.date) : t("sd_tba")}</p><h3>${esc(L(s.title))}</h3><p>${esc(L(s.text))}</p>
-      ${s.menu ? `<ul>${L(s.menu).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+      
       ${s.price ? `<span class="price">${esc(s.price)}</span>` : ""}
       ${sold ? `<button class="btn" type="button" disabled>${t("sd_soldfull")}</button><button class="btn ghost" type="button" data-wait="${s.id}">${t("sd_wait")}</button>`
              : `<button class="btn" type="button" data-book="${s.id}">${t("sd_book")}</button>`}</div></article>`; }).join("");
@@ -787,11 +783,11 @@ function renderEvents(){
   $("#evSpaces").innerHTML = L(E.spaces).map(x=>`<li>${esc(x)}</li>`).join("");
   $("#evServices").innerHTML = L(E.services).map(x=>`<span>${esc(x)}</span>`).join("");
   $("#evPh").innerHTML = CONFIG.EVENTS_IMG.map(k=>`<figure><img src="${img(k)}" alt="${esc(L(CONFIG.GALLERY_ALT))}" loading="lazy" data-zoom></figure>`).join("");
-  $("#cocktails").innerHTML = CONFIG.COCKTAILS.map(k=>`<figure><img src="${img(k)}" alt="Cocktail — Diversus" loading="lazy" data-zoom></figure>`).join("");
+  if ($("#cocktails")) $("#cocktails").innerHTML = CONFIG.COCKTAILS.map(k=>`<figure><img src="${img(k)}" alt="Cocktail — Diversus" loading="lazy" data-zoom></figure>`).join("");
 }
 
 function renderTypes(){
-  $("#types").innerHTML = CONFIG.TYPES.map(x=>`<article class="type rv in"><figure><img src="${img(x.img)}" alt="${esc(L(x.t))}" loading="lazy"></figure><div class="in"><h3>${esc(L(x.t))}</h3><p>${esc(L(x.p))}</p><a href="${x.href||"#orcamento"}" data-tipo="${x.href?"":x.tipo}">${x.href?t("ce_agenda"):t("ce_more")}</a></div></article>`).join("");
+  $("#types").innerHTML = CONFIG.TYPES.map(x=>`<article class="type rv in"><figure><img src="${img(x.img)}" alt="${esc(L(x.t))}" loading="lazy"></figure><div class="in"><h3>${esc(L(x.t))}</h3><p>${esc(L(x.p))}</p></div></article>`).join("");
 }
 document.addEventListener("click", e => { const a = e.target.closest("[data-tipo]"); if (a && a.dataset.tipo !== "") $("#e_tipo").value = a.dataset.tipo; });
 function renderGallery(){
