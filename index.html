@@ -366,6 +366,9 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
 .reel span{position:absolute;left:0;right:0;bottom:0;padding:28px 10px 12px;background:linear-gradient(transparent,rgba(14,26,20,.75));color:#F4EEDF;font:500 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;text-align:left}
 .reel::after{content:"";position:absolute;top:12px;right:12px;border:7px solid transparent;border-left:11px solid #fff;border-right:0;filter:drop-shadow(0 1px 3px #000)}
 .box:has(video) .nav{display:none}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero .wm{margin-bottom:22px}
+.hero #estado{display:none!important}
 .slide video{max-height:calc(100dvh - 90px);max-width:100%;aspect-ratio:9/16;background:#000}
 @media (max-width:1100px){.reels{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,28%);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.reels>*{scroll-snap-align:start}}
 @media (max-width:899px){.reels{grid-auto-columns:58%}}
@@ -417,9 +420,8 @@ h1,h2,h3,.lead,.sign,.quote,.list .n,.facts strong,.wm b,.logo b,.menu li a,.foo
   <div class="door"><img src="img/hero.webp" alt="Mesas postas no jardim do Diversus, entre plantas e luz natural" fetchpriority="high"></div>
   <div class="hero-txt">
     <div class="wm"><b>DIVERSUS</b><small>GARDEN LOUNGE</small></div>
-    <h1 data-t="hero_line">Casamentos e eventos no jardim secreto de Loures.</h1>
-    <div class="ctas"><a class="btn" href="#orcamento" data-t="cta_quote">Pedir orçamento</a><button class="btn ghost js-reserve" type="button" data-t="cta_table">Reservar mesa</button></div>
-    <p class="meta"><span data-t="hero_meta">Eventos · Restaurante · Bar · Esplanadas</span><span id="estado"></span></p>
+    <h1 class="vh" data-t="hero_line">Casamentos e eventos no jardim secreto de Loures.</h1>
+    <p class="meta"><span data-t="hero_meta">Eventos · Restaurante · Bar · Esplanadas</span><span id="estado" hidden></span></p>
   </div>
   <p class="side" aria-hidden="true">LOURES · 2025</p>
 </section>
