@@ -25,6 +25,7 @@ Modo desenvolvimento: em `localhost` ou com `?dev` no URL, cada envio aparece em
 - Carta real e preços (atual é exemplo).
 - Permissão para usar as fotos do Instagram; nomes dos pratos das fotos.
 - Galeria «Momentos»: autorização das pessoas que aparecem nas fotos de clientes.
+- Vídeos (reels do Instagram): autorização das pessoas e direitos da música.
 - Fotos de casamentos, batizados, empresa, namorados e tenda são ilustrativas (Unsplash, créditos em img/creditos-fotos.json): trocar por fotos reais de eventos no Diversus quando existam.
 - Data e menu do Dia dos Namorados 2027 (o cartaz é o do ano passado).
 - Telefone fixo 216 067 257 (visto nos posts) usado no botão «Ligar».
