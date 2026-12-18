@@ -352,6 +352,13 @@ form.f{background:#fff;box-shadow:0 20px 50px rgba(22,40,31,.08)}
 #orcamento,#dresscode{background:var(--sage);box-shadow:0 0 0 100vmax var(--sage);clip-path:inset(0 -100vmax)}
 #orcamento form.f{background:#fff}
 
+
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:-14px auto 30px}
+.cats button{border:1px solid var(--line);padding:10px 16px;min-height:44px;font:500 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--forest);background:#fff;transition:.3s}
+.cats button[aria-pressed=true],.cats button:hover{background:var(--forest);color:#F4EEDF;border-color:var(--forest)}
+#galeria .grid{grid-template-columns:repeat(4,1fr)}
+.more{grid-column:1/-1;justify-self:center;margin-top:16px;border:1px solid var(--forest);padding:14px 28px;font:500 11px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--forest)}
+@media (max-width:899px){#galeria .grid{grid-template-columns:1fr 1fr;gap:6px}.cats{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin-inline:-22px;padding:0 22px 4px;scrollbar-width:none}.cats button{flex:none}}
 /* v5 tipografia mais firme */
 .feat{text-align:left;width:100%}.chips{justify-content:center}
 .cta-c{text-align:center;margin-top:clamp(34px,5vw,56px)}
@@ -384,7 +391,7 @@ h1,h2,h3,.lead,.sign,.quote,.list .n,.facts strong,.wm b,.logo b,.menu li a,.foo
     <li><a href="#orcamento"><small>06</small><span data-t="m6">Orçamento</span></a></li>
     <li><a href="#mesa"><small>07</small><span data-t="m7">Restaurante & bar</span></a></li>
     <li><a href="#dresscode"><small>08</small><span data-t="m9">Dress code</span></a></li>
-    <li><a href="#galeria"><small>09</small><span data-t="m10">Galeria</span></a></li>
+    <li><a href="#galeria"><small>09</small><span data-t="m10">Momentos</span></a></li>
     <li><a href="#chegar"><small>10</small><span data-t="m11">Morada e horário</span></a></li>
   </ol>
   <div class="menu-info">
@@ -503,8 +510,10 @@ h1,h2,h3,.lead,.sign,.quote,.list .n,.facts strong,.wm b,.logo b,.menu li a,.foo
 </section>
 
 <section class="sec" id="galeria">
-  <header class="head rv"><p class="eyebrow"><b>09</b><span data-t="gal_eye">Galeria</span></p><h2 data-t="gal_title">Momentos no jardim</h2></header>
-  <div class="grid snap" id="grid" data-dots></div>
+  <header class="head rv"><p class="eyebrow"><b>09</b><span data-t="gal_eye">Momentos</span></p><h2 data-t="gal_title">Quem já celebrou connosco</h2><p class="sub" data-t="gal_sub">Clientes, festas e noites reais no Diversus.</p></header>
+  <!-- CONFIRMAR: autorização das pessoas que aparecem nas fotos (todas do Instagram do Diversus) -->
+  <div class="cats" id="cats" role="group" aria-label="Categorias"></div>
+  <div class="grid" id="grid"></div>
 </section>
 
 <section class="sec" id="chegar">
@@ -600,7 +609,14 @@ const CONFIG = {
             en:["Starter · bread, cheese, pâté, savouries and garlic prawns","Fish · salmon loin with passion fruit sauce","Meat · oven-baked black pork cheeks","Dessert · red berry panna cotta"]} }
   ],
 
-  GALLERY: ["g-01","g-02","g-03","g-04","g-05","g-06","g-07","g-08","g-09","g-10","g-11","g-12"],
+  /* Galeria por categorias (fotos reais do Instagram do Diversus). */
+  CATS: [ {id:"all",pt:"Todos",en:"All"}, {id:"cl",pt:"Clientes felizes",en:"Happy guests"}, {id:"ce",pt:"Celebrações",en:"Celebrations"}, {id:"dt",pt:"Datas especiais",en:"Special dates"}, {id:"no",pt:"Noites no jardim",en:"Garden nights"}, {id:"es",pt:"O espaço",en:"The venue"} ],
+  GALLERY: [
+    ["m-cl-044","cl"],["m-ce-095","ce"],["m-cl-054","cl"],["m-dt-090","dt"],["m-no-028","no"],["m-cl-106","cl"],["m-ce-105","ce"],["g-03","es"],
+    ["m-cl-069","cl"],["m-ce-107","ce"],["m-no-049","no"],["m-dt-082","dt"],["m-cl-087","cl"],["g-02","es"],["m-ce-098","ce"],["m-cl-110","cl"],
+    ["m-no-101","no"],["m-dt-002","dt"],["m-cl-063","cl"],["g-04","es"],["m-ce-062","ce"],["m-no-122","no"],["m-cl-068","cl"],["m-dt-004","dt"],
+    ["g-06","es"],["m-no-045","no"],["m-cl-043","cl"],["m-dt-053","dt"],["g-10","es"],["m-no-042","no"],["m-dt-014","dt"],["g-01","es"]
+  ],
   GALLERY_ALT: {pt:"Diversus Garden Lounge — momento no jardim", en:"Diversus Garden Lounge — a moment in the garden"},
   COCKTAILS: ["c-1","c-2","c-3","c-4","c-5"],
   EVENTS_IMG: ["st-tenda-2","st-aniversario-1","st-batizado-2"],   // fotos ilustrativas (Unsplash)
@@ -631,7 +647,7 @@ const CONFIG = {
   zones:{pt:["Jardim","Interior","Indiferente"], en:["Garden","Indoors","No preference"]},
 
   i18n: {
-    pt:{ nav_carta:"Contactos", m1:"Início", m2:"O jardim", m3:"À mesa", m4:"Ementa", m5:"Bar & cocktails", m6:"Datas especiais", m7:"Eventos & casamentos", m8:"Dress code", m9:"Galeria", m10:"Morada e horário",
+    pt:{ nav_carta:"Contactos", m1:"Início", m2:"O jardim", m3:"À mesa", m4:"Ementa", m5:"Bar & cocktails", m6:"Datas especiais", m7:"Eventos & casamentos", m8:"Dress code", m9:"Momentos", m10:"Morada e horário",
       h_week:"Terça a quinta", h_end:"Sexta e sábado",
       hero_line:"O jardim secreto de Loures.", hero_meta:"Restaurante · Bar · Esplanadas",
       j_eye:"O jardim", j_title:"Gastronomia, natureza e a arte de bem receber.", j_lead:"Mais do que um restaurante: um espaço pensado para conforto, tranquilidade e momentos memoráveis.",
@@ -659,7 +675,7 @@ const CONFIG = {
       dc_q:"“Para uma experiência ainda mais especial, solicitamos um traje casual chic.”", dc_not:"Não é permitido",
       dc1:"Fato de treino", dc2:"Bonés", dc3:"Chapéus", dc4:"Gorros", dc5:"Chinelos", dc6:"Calções",
       dc_thanks:"Agradecemos a preferência e compreensão. Juntos, tornamos a sua visita ainda mais especial.",
-      gal_eye:"Galeria", gal_title:"Momentos no jardim",
+      gal_eye:"Momentos", gal_title:"Momentos no jardim",
       loc_eye:"Morada e horário", loc_title:"Em Loures, à sua espera", loc_text:"Na Quinta da Piedade, a poucos minutos de Lisboa.", loc_res:"Reservas só por WhatsApp",
       copy:"Copiar morada", maps:"Google Maps", copied:"Morada copiada",
       open_now:"Aberto agora", closed_now:"Fechado agora", closes_at:"até às {h}", closed:"Encerrado",
@@ -670,9 +686,9 @@ const CONFIG = {
       wa_res:"Olá! Gostaria de reservar mesa no Diversus Garden Lounge. Nome: {nome} | Data: {data} | Hora: {hora} | Pessoas: {pax} | Zona: {zona} | Obs: {obs}. Aceito o dress code casual chic.",
       wa_ev:"Olá! Gostaria de pedir orçamento para um evento no Diversus. Nome: {nome} | Telefone: {tel} | Tipo: {tipo} | Data prevista: {data} | Convidados (aprox.): {conv} | Mensagem: {msg}",
       wa_wait:"Olá! Gostaria de entrar na lista de espera para o {t} ({d}). Nome: {nome} | Pessoas: ",
-      m1:"Início", m2:"Celebrar", m3:"O jardim", m4:"Casamentos", m5:"Agenda", m6:"Orçamento", m7:"Restaurante & bar", m8:"Ementa", m9:"Dress code", m10:"Galeria", m11:"Morada e horário", hero_line:"Casamentos e eventos no jardim secreto de Loures.", hero_meta:"Eventos · Restaurante · Bar · Esplanadas", cta_quote:"Pedir orçamento", cta_table:"Reservar mesa", ce_eye:"Celebrar no Diversus", ce_title:"Cada ocasião merece um cenário à altura", ce_sub:"Um jardim com mais de 800 plantas, salão, esplanadas e uma equipa dedicada a cada detalhe.", ce_more:"Pedir orçamento", ce_agenda:"Ver agenda", ca_eye:"Casamentos", ca_title:"O sim mais bonito, entre árvores e luz.", ca_lead:"Da cerimónia ao último brinde: jardim, tenda exterior e salão com pista de dança, num só lugar.", st_eye:"Como funciona", st_title:"Do primeiro contacto ao grande dia", st1:"Contacto", st1p:"Conte-nos a data, o tipo de evento e o número de convidados.", st2:"Visita", st2p:"Mostramos o jardim, a tenda e o salão, sem compromisso.", st3:"Proposta", st3p:"Menu, decoração, luz e som à sua medida, num orçamento claro.", st4:"O seu dia", st4p:"Nós tratamos de tudo. A si, resta celebrar.", sd_title:"Agenda de datas especiais", ev_title:"Peça o seu orçamento", b_quote:"Orçamento", f_stock:"Algumas fotografias de eventos são ilustrativas (Unsplash).", bar_line:"Cocktails de fruta fresca, sangria e mais de 60 gins."
+      m1:"Início", m2:"Celebrar", m3:"O jardim", m4:"Casamentos", m5:"Agenda", m6:"Orçamento", m7:"Restaurante & bar", m8:"Ementa", m9:"Dress code", m10:"Momentos", m11:"Morada e horário", hero_line:"Casamentos e eventos no jardim secreto de Loures.", hero_meta:"Eventos · Restaurante · Bar · Esplanadas", cta_quote:"Pedir orçamento", cta_table:"Reservar mesa", ce_eye:"Celebrar no Diversus", ce_title:"Cada ocasião merece um cenário à altura", ce_sub:"Um jardim com mais de 800 plantas, salão, esplanadas e uma equipa dedicada a cada detalhe.", ce_more:"Pedir orçamento", ce_agenda:"Ver agenda", ca_eye:"Casamentos", ca_title:"O sim mais bonito, entre árvores e luz.", ca_lead:"Da cerimónia ao último brinde: jardim, tenda exterior e salão com pista de dança, num só lugar.", st_eye:"Como funciona", st_title:"Do primeiro contacto ao grande dia", st1:"Contacto", st1p:"Conte-nos a data, o tipo de evento e o número de convidados.", st2:"Visita", st2p:"Mostramos o jardim, a tenda e o salão, sem compromisso.", st3:"Proposta", st3p:"Menu, decoração, luz e som à sua medida, num orçamento claro.", st4:"O seu dia", st4p:"Nós tratamos de tudo. A si, resta celebrar.", sd_title:"Agenda de datas especiais", ev_title:"Peça o seu orçamento", b_quote:"Orçamento", gal_title:"Quem já celebrou connosco", gal_sub:"Clientes, festas e noites reais no Diversus.", gal_more:"Ver todas", f_stock:"Algumas fotografias de eventos são ilustrativas (Unsplash).", bar_line:"Cocktails de fruta fresca, sangria e mais de 60 gins."
     },
-    en:{ nav_carta:"Contact", m1:"Home", m2:"The garden", m3:"At the table", m4:"Menu", m5:"Bar & cocktails", m6:"Special dates", m7:"Events & weddings", m8:"Dress code", m9:"Gallery", m10:"Address & hours",
+    en:{ nav_carta:"Contact", m1:"Home", m2:"The garden", m3:"At the table", m4:"Menu", m5:"Bar & cocktails", m6:"Special dates", m7:"Events & weddings", m8:"Dress code", m9:"Moments", m10:"Address & hours",
       h_week:"Tuesday to Thursday", h_end:"Friday and Saturday",
       hero_line:"The secret garden of Loures.", hero_meta:"Restaurant · Bar · Terraces",
       j_eye:"The garden", j_title:"Food, nature and the art of hospitality.", j_lead:"More than a restaurant: a place made for comfort, calm and memorable moments.",
@@ -700,7 +716,7 @@ const CONFIG = {
       dc_q:"“For an even more special experience, we kindly ask for casual chic attire.”", dc_not:"Not allowed",
       dc1:"Tracksuits", dc2:"Caps", dc3:"Hats", dc4:"Beanies", dc5:"Flip-flops", dc6:"Shorts",
       dc_thanks:"Thank you for your preference and understanding. Together, we make your visit even more special.",
-      gal_eye:"Gallery", gal_title:"Moments in the garden",
+      gal_eye:"Moments", gal_title:"Moments in the garden",
       loc_eye:"Address & hours", loc_title:"In Loures, waiting for you", loc_text:"In Quinta da Piedade, a few minutes from Lisbon.", loc_res:"Bookings via WhatsApp only",
       copy:"Copy address", maps:"Google Maps", copied:"Address copied",
       open_now:"Open now", closed_now:"Closed now", closes_at:"until {h}", closed:"Closed",
@@ -708,7 +724,7 @@ const CONFIG = {
       foot_line:"Here, every detail is designed to bring you back.", f_livro:"Complaints Book",
       f_demo:"Demo proposal created by Franco Brito — not the official website.", f_dev:"Design and development",
       b_call:"Call", b_book:"Book", b_go:"Directions",
-      m1:"Home", m2:"Celebrate", m3:"The garden", m4:"Weddings", m5:"Agenda", m6:"Quote", m7:"Restaurant & bar", m8:"Menu", m9:"Dress code", m10:"Gallery", m11:"Address & hours", hero_line:"Weddings and events in the secret garden of Loures.", hero_meta:"Events · Restaurant · Bar · Terraces", cta_quote:"Request a quote", cta_table:"Book a table", ce_eye:"Celebrate at Diversus", ce_title:"Every occasion deserves the right setting", ce_sub:"A garden with more than 800 plants, a hall, terraces and a team devoted to every detail.", ce_more:"Request a quote", ce_agenda:"See agenda", ca_eye:"Weddings", ca_title:"The most beautiful “I do”, among trees and light.", ca_lead:"From the ceremony to the last toast: garden, outdoor marquee and a hall with dance floor, all in one place.", st_eye:"How it works", st_title:"From first contact to the big day", st1:"Contact", st1p:"Tell us the date, the type of event and the number of guests.", st2:"Visit", st2p:"We show you the garden, the marquee and the hall, no commitment.", st3:"Proposal", st3p:"Menu, decoration, lighting and sound tailored to you, in a clear quote.", st4:"Your day", st4p:"We take care of everything. You just celebrate.", sd_title:"Special dates agenda", ev_title:"Request your quote", b_quote:"Quote", f_stock:"Some event photos are illustrative (Unsplash).", bar_line:"Fresh fruit cocktails, sangria and more than 60 gins."
+      m1:"Home", m2:"Celebrate", m3:"The garden", m4:"Weddings", m5:"Agenda", m6:"Quote", m7:"Restaurant & bar", m8:"Menu", m9:"Dress code", m10:"Moments", m11:"Address & hours", hero_line:"Weddings and events in the secret garden of Loures.", hero_meta:"Events · Restaurant · Bar · Terraces", cta_quote:"Request a quote", cta_table:"Book a table", ce_eye:"Celebrate at Diversus", ce_title:"Every occasion deserves the right setting", ce_sub:"A garden with more than 800 plants, a hall, terraces and a team devoted to every detail.", ce_more:"Request a quote", ce_agenda:"See agenda", ca_eye:"Weddings", ca_title:"The most beautiful “I do”, among trees and light.", ca_lead:"From the ceremony to the last toast: garden, outdoor marquee and a hall with dance floor, all in one place.", st_eye:"How it works", st_title:"From first contact to the big day", st1:"Contact", st1p:"Tell us the date, the type of event and the number of guests.", st2:"Visit", st2p:"We show you the garden, the marquee and the hall, no commitment.", st3:"Proposal", st3p:"Menu, decoration, lighting and sound tailored to you, in a clear quote.", st4:"Your day", st4p:"We take care of everything. You just celebrate.", sd_title:"Special dates agenda", ev_title:"Request your quote", b_quote:"Quote", gal_title:"They celebrated with us", gal_sub:"Real guests, parties and nights at Diversus.", gal_more:"See all", f_stock:"Some event photos are illustrative (Unsplash).", bar_line:"Fresh fruit cocktails, sangria and more than 60 gins."
     }
   }
 };
@@ -791,8 +807,14 @@ function renderTypes(){
 }
 document.addEventListener("click", e => { const a = e.target.closest("[data-tipo]"); if (a && a.dataset.tipo !== "") $("#e_tipo").value = a.dataset.tipo; });
 function renderGallery(){
-  $("#grid").innerHTML = CONFIG.GALLERY.map(k=>`<figure><img src="${img(k)}" alt="${esc(L(CONFIG.GALLERY_ALT))}" loading="lazy" data-zoom></figure>`).join("");
+  $("#cats").innerHTML = CONFIG.CATS.map(c=>`<button type="button" data-cat="${c.id}" aria-pressed="${c.id===cat}">${esc(L(c))}</button>`).join("");
+  const alt = L(CONFIG.GALLERY_ALT), list = CONFIG.GALLERY.filter(g => cat==="all" || g[1]===cat);
+  $("#grid").innerHTML = list.slice(0, cat==="all" && !galMore ? 12 : 99).map(([k,c])=>`<figure><img src="${img(k)}" alt="${esc(L(CONFIG.CATS.find(x=>x.id===c)))} — ${esc(alt)}" loading="lazy" data-zoom></figure>`).join("")
+    + (cat==="all" && !galMore && list.length>12 ? `<button type="button" class="more" id="galMore">${t("gal_more")} (${list.length})</button>` : "");
 }
+let cat = "all", galMore = false;
+document.addEventListener("click", e => { const b = e.target.closest("[data-cat]"); if (b){ cat = b.dataset.cat; galMore = false; renderGallery(); }
+  if (e.target.closest("#galMore")){ galMore = true; renderGallery(); } });
 
 const box = $("#box"), track = $("#track"); let last;
 document.addEventListener("click", e => {
